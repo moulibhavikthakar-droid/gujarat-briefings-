@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-11-29
+window: 2026-11-27 → 2026-11-29
+queries: ["Gujarat news 2026-11-29", "Gujarat government announcement November 28 2026", "Ahmedabad news 28 November 2026", "GIFT City Dholera Surat diamond November 2026", "Gujarat Bhupendra Patel November 28 2026", "SAUNI pipeline Devbhumi Dwarka Rs 103.46 crore", "Shivrajpur beach Blue Flag facilities inaugurated Bhupendra Patel 2026", "Gujarat Chamber of Commerce annual get-together Bhupendra Patel November 2026", "Surat OR Vadodara OR Rajkot news November 28 2026", "Gujarat IMD weather cold forecast November 2026", "Gujarat industry investment MoU 27 November 2026", "Gujarat CM Dwarka review 16 departments November 28 2026"]
+items_considered: 10
+items_published: 5
+items_struck: [Meher Samaj Bhavan cost ₹7.5 crore (figure only) | reason: uncorroborated (single source); CM prays at Dwarka Jagat Mandir before dept reviews | reason: uncorroborated (reports conflict on location/date of reviews vs Gandhinagar dateline); ₹4.08 lakh crore 2026-27 Budget figure | reason: uncorroborated (single wire source, not needed); CMO 27 Nov post on Vibrant Gujarat Summit Jan 10-12 2027 | reason: no_dateline (summit date report undated); IMD Gujarat weather (Nov 2/7/14 bulletins) | reason: out_of_window; Smit Machchhar Visisht Gujarat Garima Award | reason: out_of_window (~Nov 9); Gujarat Samachar 28-11-2026 e-paper pages | reason: no content retrieved; South Gujarat regional summit ₹3.53 lakh cr MoUs | reason: out_of_window (May 2026)]
+sections_empty: []
+corpus_staleness_warning: true (broad date queries returned mostly stale/undated listing pages; in-window items found only via targeted queries)
+notes: WebFetch blocked for deshgujarat.com, aninews.in, thehansindia.com, nationpress.com, socialnews.xyz (not in network allowlist). Datelines verified from search-tool article metadata and date-stamped article URLs (socialnews.xyz/2026/11/27|28, webindia123 20261127/20261129, ANI 20261128), not from fetched article bodies.
+email_delivery: sent
