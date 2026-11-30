@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-11-30
+window: 2026-11-28 → 2026-11-30
+queries: ["Gujarat news 2026-11-30", "Gujarat government announcement November 29 2026", "Ahmedabad news November 29 2026", "Gujarat news November 28 2026 OR November 29 2026 OR November 30 2026", "GIFT City OR Dholera OR Surat diamond news November 2026", "Gujarat cold weather IMD Ahmedabad temperature late November 2026", "Ahmedabad Metro Phase 2 Gandhinagar status 2026 (deep dive)"]
+items_considered: 6
+items_published: 0 (plus Mega-Project Deep Dive: Ahmedabad Metro Phase II, using reporting from January and June 2026)
+items_struck: [Gujarat govt to honour pilot Smit Machchhar with Visisht Gujarat Garima Award | reason: out_of_window (~2026-11-09); DeshGujarat items: ACB arrest of a sarpanch and talati, RTO HSRP checks | reason: out_of_window (2026-11-02); India TV Gujarat headlines: Chhatral GIDC boiler blast, Gandhinagar building collapse | reason: no_dateline (labelled "216 days ago"); Kiran Gems exits Surat Diamond Bourse | reason: no_dateline; Phase 2A length 6.032 km / Phase 2B ₹1,071 crore | reason: uncorroborated (deep dive)]
+sections_empty: [Top Headlines, Politics & Governance, Business & Economy, Infrastructure & Development, Local News & Culture]
+corpus_staleness_warning: true (no search result dated 2026-11-10 or later; deshgujarat.com, pmindia.gov.in and timesofindia.indiatimes.com could not be fetched from the session network)
+email_delivery: sent (note: emailed copy credits "NewKerala/IANS"; IANS was not verified, so the repo copy says "NewKerala")
