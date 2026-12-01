@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-01
+window: 2026-11-29 → 2026-12-01
+queries: ["Gujarat news 2026-12-01", "Gujarat government announcement 1 December 2026", "Ahmedabad news November 30 2026", "GIFT City OR Dholera OR Surat diamond news 30 November 2026", "Gujarat December 2026 news Bhupendra Patel", "Gujarat weather IMD cold wave forecast December 1 2026", "Gujarat 29 November 2026 OR 30 November 2026 Surat Vadodara Rajkot news", "Hospica 2026 Ahmedabad Bhupendra Patel healthcare expo"]
+items_considered: 7
+items_published: 1
+items_struck: [CM hands appointment letters to 26 Assistant Directors (IT), Gandhinagar (Nation Press) | reason: no_dateline (date only from search snippet; article fetch blocked by network policy); CM launches 240 projects worth ₹753 crore in Navsari + tribal employment scheme | reason: no_dateline / uncorroborated; Surat bullet train station diamond-inspired design revealed | reason: out_of_window (2026-11-28; used only in Mega-Project Deep Dive with date stated); IMD Ahmedabad state forecast of dry weather | reason: out_of_window (issued 2026-11-25); IMD all-India bulletin, no cold wave next 7 days | reason: out_of_window (2026-11-28) / out_of_scope (not Gujarat-specific); Extended-range forecast of below-normal night temps in north Gujarat (Archynewsy) | reason: no_dateline / uncorroborated; Gujarat govt revised vehicle procurement policy and 198 MCM water release (ANI topic page) | reason: no_dateline (truncated snippets)]
+sections_empty: [Business & Economy, Infrastructure & Development, Local News & Culture]
+corpus_staleness_warning: true (search index surfaced mostly early-November 2026 items; DeshGujarat, ANI, Nation Press, Indian Masterminds blocked from direct fetch by session network policy — articles could not be opened to verify datelines)
+email_delivery: sent
