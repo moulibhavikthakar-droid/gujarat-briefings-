@@ -1,21 +1,17 @@
-🗓️ Gujarat Daily Briefing | 2026-09-27
+🗓️ Gujarat Daily Briefing | 2026-12-02
 
 **Top Headlines:**
-• Congress and BJP finalized candidate lists for the Gandhinagar Municipal Corporation civic polls as nominations closed; Congress's second list added 16 candidates, taking its total to 35 (Gandhinagar) (TV9 Gujarati / TheHawk.in, Sept 26, 2026)
-• A three-day nationwide bank strike (Sept 28–30) called by the United Forum of Bank Unions will hit Gujarat hard: over 1 lakh employees across 16 banks and roughly 5,400 branches statewide, with about 30,000 employees in Ahmedabad alone (Ahmedabad and statewide) (Indian Masterminds / Gujarat Samachar, Sept 25–27, 2026)
-• The Ambaji Bhadarvi Poonam Mahamela drew record crowds as it entered its final days, with 3.72 lakh devotees recorded on Day 6 alone (Ambaji, Banaskantha district) (Sandesh, Sept 25–26, 2026)
-• GIFT City marked World Tourism Day with Deputy CM Harsh Sanghavi discussing plans to grow Gujarat's tourism sector (Gandhinagar) (Gujarat First, Sept 27, 2026)
+• Deputy CM Harsh Sanghavi inspected the Mahatma Mandir venue and held a review meeting with Industries Department officials and summit committee heads on preparations for the Vibrant Gujarat Global Summit 2027, scheduled for January 10–12, 2027. [Gandhinagar] (IANS via The Hawk / Social News XYZ, 2026-12-01)
+• Gujarat BJP launched its 25-day "Seva Doot Abhiyan" outreach drive on December 1, deploying two leaders in each of the state's 182 Assembly constituencies; the drive runs until December 25, after which each Seva Doot will submit a constituency-wise report to the party leadership. [Statewide] (The Hawk; The Open Press, 2026-12-01)
+• Chief Minister Bhupendra Patel distributed appointment letters to 26 newly appointed Assistant Directors (IT) of the Science and Technology Department at Swarnim Sankul-1, urging them to use technology to improve grievance redressal and citizen services. [Gandhinagar] (CMO Gujarat; IANS via The Hans India, 2026-11-30)
 
 **Key Sections:**
-🏛️ Politics & Governance — Nomination filing for the 44-seat, 11-ward Gandhinagar Municipal Corporation closed on September 26; BJP and Congress completed their candidate slates, with Congress's second list of 16 names bringing its total to 35 (TV9 Gujarati; TheHawk.in, Sept 26, 2026).
-
-💼 Business & Economy — The United Forum of Bank Unions' three-day strike (Sept 28–30) over a five-day banking week demand is expected to shut roughly 5,400 branches and affect over 1 lakh public-sector bank employees across 16 banks in Gujarat, with about 30,000 in Ahmedabad; private lenders (ICICI, HDFC, Axis) and cooperative banks will operate normally, and SLBC-Gujarat has urged customers to complete transactions in advance (Indian Masterminds; Gujarat Samachar; Upstox, Sept 25–27, 2026). Separately, GIFT City hosted a World Tourism Day event on September 27 with Deputy CM Harsh Sanghavi (Gujarat First, Sept 27, 2026).
-
+🏛️ Politics & Governance — BJP's Seva Doot Abhiyan (Dec 1–25) assigns two leaders per Assembly seat across all 182 constituencies, with the stated aim of explaining eligibility and application processes for Central and state government schemes (The Hawk; The Open Press, 2026-12-01). CM Bhupendra Patel inducted 26 Assistant Directors (IT) in the presence of Science and Technology Minister Arjun Modhwadia, tying the department's work to the "Viksit Gujarat 2047" vision (CMO Gujarat; The Hans India, 2026-11-30).
+💼 Business & Economy — Preparations for the Vibrant Gujarat Global Summit 2027 (theme: "Viksit Gujarat – Shaping Global Future") were reviewed at Mahatma Mandir by Deputy CM Harsh Sanghavi, who inspected the main convention hall and seminar halls; the summit is set for January 10–12, 2027 (IANS via The Hawk / Social News XYZ, 2026-12-01; vibrantgujarat.com).
 🏗️ Infrastructure & Development — No verified updates in the last 48 hours.
-
-🌍 Local News & Culture — The Ambaji Bhadarvi Poonam Mahamela in Banaskantha district drew 3.72 lakh devotees on its sixth day (Sept 25) as the seven-day fair entered its final stretch, with cumulative attendance running into the tens of lakhs (Sandesh; Organiser; GSTV, Sept 25–26, 2026). IMD's Ahmedabad centre forecast light-to-moderate rain and thundershowers at isolated places in South Gujarat districts, including Surat, Vadodara, Tapi, Dang and Narmada, for September 27 (IMD Ahmedabad state forecast, issued Sept 26, 2026).
+🌍 Local News & Culture — No verified updates in the last 48 hours.
 
 **Brief Summary:**
-Gujarat's news cycle this window was shaped by two converging civic events — finalized candidate lists for the Gandhinagar Municipal Corporation polls and a looming three-day bank strike — alongside the closing days of the Ambaji Bhadarvi Poonam Mahamela, which drew lakhs of pilgrims to Banaskantha district. GIFT City also marked World Tourism Day, underscoring Gujarat's push to expand its tourism sector.
+Gandhinagar's agenda over the past 48 hours centred on preparations for the Vibrant Gujarat Global Summit 2027 and the induction of 26 IT officers into the state's Science and Technology Department. On the political side, the ruling BJP began a 25-day statewide outreach drive covering all 182 Assembly seats.
 
-**Sources consulted:** TV9 Gujarati, TheHawk.in, Indian Masterminds, Gujarat Samachar, Upstox, Zeebiz, Sandesh, Organiser, GSTV, Gujarat First, IMD Ahmedabad (mausam.imd.gov.in)
+**Sources consulted:** CMO Gujarat (cmogujarat.gov.in); IANS (via The Hawk, Social News XYZ, The Hans India, Punjab Kesari English); The Open Press; vibrantgujarat.com

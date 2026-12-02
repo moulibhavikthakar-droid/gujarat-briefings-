@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-02
+window: 2026-11-30 → 2026-12-02
+queries: ["Gujarat news 2026-12-02", "Gujarat government announcement December 2 2026", "Ahmedabad news December 1 2026", "GIFT City OR Surat diamond OR Dholera news December 2026", "Gujarat \"December 1, 2026\" OR \"Dec 1, 2026\" OR \"30 November 2026\"", "Gujarat Bhupendra Patel December 2026", "Ahmedabad Surat Vadodara Rajkot news 1 December 2026 (domain-filtered; failed: domains blocked)", "Gujarat news November 30 2026 OR December 1 2026 Gandhinagar", "Harsh Sanghavi reviews Vibrant Gujarat 2027 preparations Mahatma Mandir", "Gujarat BJP Seva Doot Abhiyan 182 seats 25 days", "Bhupendra Patel 26 IT Assistant Directors appointment letters Gandhinagar", "Gujarat fencing subsidy ₹300 per metre farmers 1 lakh applications"]
+items_considered: 11
+items_published: 3
+items_struck: [Gujarat ATS arrests JeM suspect in Vadodara with AK-47 | reason: out_of_window (dated 2026-11-27); CM Bhupendra Patel attends Hospica 2026 expo, Ahmedabad | reason: out_of_window (2026-11-29); Wire-fencing subsidy raised to Rs 300/m, ~1 lakh applications | reason: out_of_window (IANS 2026-11-25); RRU to host inter-university Wushu meet (Dec 25-30) and Night Run (Dec 12) | reason: no_dateline (article date not verified); Gujarat Constitution Day seminar/Patel photo exhibition | reason: out_of_window (Nov 26); ATS ONGC crude oil theft arrests (6) | reason: no_dateline; Kutch road accident, 7 killed | reason: no_dateline; Chhatral GIDC boiler blast, 4 killed | reason: no_dateline; Notices to 175 hotels / caste-sign vehicle ban | reason: no_dateline]
+sections_empty: [Infrastructure & Development, Local News & Culture]
+corpus_staleness_warning: false
+email_delivery: sent
+notes: WebFetch/curl blocked by session network policy (deshgujarat.com, nationpress.com, aninews.in, newsonair.gov.in, pib.gov.in unreachable); TOI/Indian Express/Ahmedabad Mirror/Divya Bhaskar blocked from search tool. Datelines verified via search-tool article extraction and URL date paths (e.g. socialnews.xyz/2026/12/01), cross-checked across 2+ outlets incl. official CMO Gujarat release.
