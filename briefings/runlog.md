@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-03
+window: 2026-12-01 → 2026-12-03
+queries: ["Gujarat news December 3 2026", "Gujarat government announcement December 2 2026", "Ahmedabad news December 2026", "GIFT City OR Dholera OR Surat diamond news December 2026", "Bhupendra Patel December 1 2026 Gujarat", "Gujarat bank strike December 3 2026", "Gujarat DA hike 3 percent 9.69 lakh employees pensioners cabinet December 2026", "Gujarat Surat Vadodara Rajkot news 2 December 2026", "\"December 2, 2026\" Gujarat", "bank strike IDBI stake sale December 3 Ahmedabad branches shut", "Gujarat cold weather IMD Ahmedabad temperature December 2026", "Gujarat drought relief farmers Rs 11,000 per hectare", "ગુજરાત બેંક હડતાળ 3 ડિસેમ્બર 25,000 કર્મચારીઓ", "Gujarat 2027-28 budget preparations finance department meeting", "Gujarat news \"1 December 2026\" OR \"December 1, 2026\" Ahmedabad Surat", "Ahmedabad Metro Phase 2 latest news November 2026", "Union Cabinet approves Ahmedabad Metro Phase 2A Koteshwar Road airport Rs 2,169 crore date"]
+items_considered: 9
+items_published: 2 (+ Mega-Project Deep Dive: Ahmedabad Metro Phase II)
+items_struck: [Gujarat 3% DA hike for 9.69 lakh employees/pensioners | reason: out_of_window (announced 2026-11-04; one search summary misdated it to 2026-12-02); Gujarat ~25,000 bank employees join Dec 3 nationwide strike over IDBI stake sale, ~₹1,200 cr transactions hit | reason: no_dateline (Gujarat-specific reports' publish dates unverified, appear to be from late Nov; in-window coverage is national only); Vadodara ATS arrests suspected JeM operative | reason: out_of_window (2026-11-27); HOSPICA 2026 healthcare expo, CM gives awards, Ahmedabad | reason: no_dateline ("Sunday" = 2026-11-29, outside window); CMO women's empowerment video post | reason: out_of_scope (social media post, not news); Chhatral GIDC boiler blast, 4 dead | reason: no_dateline; Gujarat notices to 175 hotels / caste signs on vehicles ban | reason: no_dateline; Engiexpo Ahmedabad 2026 / ₹32.47 cr drainage project | reason: no_dateline]
+sections_empty: [Business & Economy, Infrastructure & Development, Local News & Culture]
+corpus_staleness_warning: true (search index thin for 2026-12-01→03; WebFetch blocked by network policy for deshgujarat.com, gujaratsamachar.com, gujaratfirst.com, connectgujarat.com, justahmedabad.com, pmindia.gov.in, gujaratmetrorail.com — datelines verified via search-result metadata only)
+email_delivery: sent
