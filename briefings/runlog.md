@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-04
+window: 2026-12-02 → 2026-12-04
+queries: ["Gujarat news December 4 2026", "Gujarat government announcement December 3 2026", "deshgujarat December 2026", "Ahmedabad Surat news 3 December 2026", "GIFT City OR Dholera OR Ahmedabad metro OR Surat diamond December 2026", "\"Bhupendra Patel\" \"National Public Policy Conclave\" 2026 Gandhinagar", "Gujarat IOACON 2026 medical devices park Bhupendra Patel", "Ahmedabad municipal schools winter timings December 2026", "Gujarat \"December 3, 2026\" OR \"December 2, 2026\" news", "Gujarat cold wave IMD Ahmedabad forecast December 2026 temperature Naliya"]
+items_considered: 16
+items_published: 3
+items_struck: [Gujarat Medical Devices Park for implants/robotic surgery announced at IOACON 2026 | reason: uncorroborated (single source, article unfetchable); AMC/Surat municipal schools revise winter timings (453 schools) | reason: no_dateline; Extra ₹2,500/hectare drought aid for four districts | reason: no_dateline; Surat NRI wedding-season shopping boom | reason: no_dateline; Former AMC corporator Iqbal Shaikh dies | reason: out_of_window; Naliya 12.4°C / other city minimums | reason: uncorroborated (sources conflict: 12.4 vs 13°C) — figure dropped, qualitative claim kept; CGST search at Surat groups incl. Laxmi Diamond | reason: uncorroborated (paraphrased Gujarati e-paper snippet, unverifiable); Ahmedabad police drug drive, 99 positive | reason: uncorroborated; 1,200 crematorium furnaces plan | reason: uncorroborated; Gandhinagar ACB complaint vs ex-ministers' telephone operator | reason: uncorroborated; Vadodara Hindu convention on 5th | reason: uncorroborated; Gandhinagar–Jodhpur Express cancellations | reason: uncorroborated; 63 DySP transfers | reason: out_of_window (2026-12-01); Bhavnagar hooch case charges framed vs 42 | reason: out_of_window (2026-12-01); Ahmedabad Metro Sabarmati station opening 28 Nov | reason: out_of_window; Police LRD 12,752 posts / moong MSP procurement from Nov 30 | reason: out_of_window]
+sections_empty: [Infrastructure & Development]
+corpus_staleness_warning: false
+email_delivery: sent
+note: WebFetch blocked by network policy for all news hosts tried (nationpress.com, theblunttimes.in, english.gujaratsamachar.com, deshgujarat.com, menafn.com, thehawk.in, sandesh.com, gujaratfirst.com); datelines taken from search-tool-reported article text/URLs only. Allow these domains in the environment network settings to enable full-article verification.
