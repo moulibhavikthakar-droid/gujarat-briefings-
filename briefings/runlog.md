@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-05
+window: 2026-12-03 → 2026-12-05
+queries: ["Gujarat news December 5 2026", "Gujarat government announcement December 2026", "Ahmedabad news 4 December 2026", "GIFT City OR Dholera OR Surat diamond December 2026", "Omspace Rocket Gujarat MoU Giga Factory 1,634 crore Vibrant Gujarat", "Siddhpur bridge 1,391 crore Bhupendra Patel approves", "Ahmedabad Metro Phase 2 Gandhinagar status November 2026"]
+items_considered: 9
+items_published: 2 (+ Mega-Project Deep Dive: Ahmedabad Metro Phase II, Jan 11 2026 reporting)
+items_struck: [Deputy CM Harsh Sanghavi '1000 decisive days' drug-free campaign, 48+ helpline cases in six days | reason: no_dateline (single outlet Asianet/ANI, no article-level dateline verifiable; page fetch blocked) / uncorroborated; CM highlights six Vision Economy Master Plans at National Public Policy Conclave-2026, Gandhinagar | reason: no_dateline (single outlet Bhaskarlive/IANS, no verified article dateline); UCC bill assent / Chhatral GIDC boiler blast (India TV listing) | reason: out_of_window (~221 days old); New Cabinet ministers (DeshGujarat) | reason: out_of_window; Ahmedabad hostel food hunger strike | reason: out_of_window (Jun 2026); Sabarmati Railway metro station opened 28 Nov 2026 | reason: out_of_window / uncorroborated (Wikipedia only); Surat Diamond Bourse / DREAM City items | reason: out_of_window]
+sections_empty: [Politics & Governance, Local News & Culture]
+corpus_staleness_warning: true (generic date-anchored searches returned mostly stale/undated pages; WebFetch blocked for news hosts, datelines verified via URL date paths and multiple outlets)
+email_delivery: sent
