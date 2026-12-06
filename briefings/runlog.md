@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-06
+window: 2026-12-04 → 2026-12-06
+queries: ["Gujarat news December 6, 2026", "Gujarat government announcement 5 December 2026", "Ahmedabad news December 2026 deshgujarat", "GIFT City OR Dholera OR Surat diamond December 2026", "Bhupendra Patel suspends officials Kutch pumping station December 2026", "Harsh Sanghavi drug-free Gujarat 1000 days December 4 2026"]
+note: direct page fetches failed (hosts not in session network allowlist: deshgujarat.com, menafn.com, newsable.asianetnews.com, indianmasterminds.com, sandesh.com, aninews.in); datelines verified from search-result datelines and dated article URLs only
+items_considered: 16
+items_published: 4
+items_struck: [Kutch extra 1 crore kg fodder / Tappar Dam water supply / Rs 80 per animal assistance | reason: no_dateline; 750 PM-eBus Sewa e-buses across 8 cities, 293 operational | reason: no_dateline; 48-hour statewide drug crackdown 974.45 kg seized, 141 arrested | reason: uncorroborated (single ANI report, figures conflict with headline's 124 NDPS cases); 48+ helpline cases in six days | reason: uncorroborated; Vadodara 85 NDPS cases / 107 accused | reason: uncorroborated; Ahmedabad traffic police restore on-the-spot fines | reason: out_of_window (2026-12-03); Ahmedabad RTO notices to Uber/Ola, Rapido licence suspension | reason: out_of_window (2026-12-01); Rs 1,391 crore Ahmedabad–Palanpur elevated bridge approval | reason: no_dateline; Vadodara JeM suspect arrested with AK-47 | reason: no_dateline; SpiceJet halts operations incl. Ahmedabad | reason: out_of_scope / no_dateline; RBI repo rate hike | reason: out_of_scope; farmer fights leopard | reason: no_dateline; 175 hotels notices | reason: no_dateline; caste-sign ban on private vehicles | reason: no_dateline; GDG Ahmedabad DevFest | reason: no_dateline; GIFT City/Dholera/DREAM City items | reason: no_dateline / out_of_window]
+sections_empty: [Infrastructure & Development, Local News & Culture]
+corpus_staleness_warning: false
+email_delivery: sent
