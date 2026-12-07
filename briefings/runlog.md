@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-07
+window: 2026-12-05 → 2026-12-07
+queries: ["Gujarat news 2026-12-07", "Gujarat government announcement December 6 2026", "Ahmedabad news December 7 2026", "GIFT City Surat diamond Dholera news December 2026", "Bhupendra Patel suspends three engineers Sardar Sarovar Narmada Nigam Kutch irrigation December 2026", "Gujarat 21 MoUs Rs 27,600 crore Vibrant Gujarat Global Summit 2027", "Gujarat drought declared Devbhumi Dwarka Kutch Porbandar Jamnagar 2026", "Gujarat December 6 2026 news Surat Vadodara Rajkot", "Gujarat CM Bhupendra Patel Kutch visit December 5 2026 review meeting", "Gujarat cold wave IMD Ahmedabad forecast December 2026 Naliya temperature", "Surat police encounter drug peddlers firing December 2026", "Porbandar dharna Jetpur dyeing effluent sea pipeline December 2026", "tv9gujarati 07 December 2026 latest live news Gujarat", "Gujarat business investment news December 5/6/7 2026", "Ahmedabad metro bullet train Gujarat infrastructure news December 2026"]
+items_considered: 10
+items_published: 3
+items_struck: [Gujarat signs 21 MoUs worth Rs 27,600 crore ahead of Vibrant Gujarat 2027 | reason: out_of_window (signed Dec 1–2, 2026); Four districts (Devbhumi Dwarka, Kutch, Jamnagar, Porbandar) declared drought-affected | reason: out_of_window (Oct 26, 2026); CM inaugurates 66 works worth Rs 430+ crore in Kutch | reason: out_of_window (PTI dateline Dec 4); Bullet train stations to get accessibility features | reason: out_of_window (Dec 4, 2026); Vadodara JeM suspect arrest / ATS | reason: out_of_window (Nov 27, 2026); Congress protest at Gondal market yard (Rajkot) | reason: uncorroborated (single live-blog summary, no details); Porbandar 36-hour dharna against Jetpur effluent discharge | reason: uncorroborated (single live-blog summary; only 2024 coverage otherwise); Gujarat First Dec 7 preview items (Vibrant Gujarat Delhi press conference, anti-drug campaign update, Rabi sowing guidelines) | reason: no_dateline (scheduled/preview items, article not retrievable)]
+sections_empty: [Infrastructure & Development]
+corpus_staleness_warning: true (generic date queries returned mostly Nov 2026 and older items; WebFetch blocked for deshgujarat.com, gujaratfirst.com, bombaysamachar.com, indiashippingnews.com — datelines verified from search-result metadata/URL dates only)
+email_delivery: sent
