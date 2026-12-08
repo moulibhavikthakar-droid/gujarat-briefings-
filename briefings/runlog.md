@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-08
+window: 2026-12-06 → 2026-12-08
+queries: ["Gujarat news 2026-12-08", "Gujarat government announcement December 7 2026", "Ahmedabad news December 2026", "GIFT City Surat diamond Dholera news December 2026", "Gujarat \"December 7, 2026\" OR \"7 December 2026\" news Ahmedabad Surat Vadodara Rajkot", "Bhupendra Patel Gandhinagar December 6 2026", "Gujarat anti-drug drive 647 kg narcotics 86 arrests", "semiconductor leadframe plant Gujarat December 2026", "Ahmedabad GIFT City metro Phase-2B gazette notification"]
+items_considered: 13
+items_published: 3
+items_struck: [Drug accused shot in leg escaping custody | reason: out_of_window (2026-11-29); Suspected JeM operative arrested in Vadodara | reason: out_of_window (2026-11-27); Notices to 175 hotels / caste-sign ban / Chhatral GIDC boiler blast / leopard attack / ONGC crude theft | reason: no_dateline; Agriculture dept rabi sowing guidelines (Gujarat First) | reason: no_dateline (snippet only, article unfetchable); Manek Chowk traffic restrictions 7 Dec–7 Jan | reason: uncorroborated (single non-official source); Sandesh 3 PM roundup items (Gondal Ashapura dam body, Ahmedabad hospital escape, Deesa warehouse theft, groundnut oil) | reason: no_dateline (snippet only, article unfetchable); Suvarna Innovations Rs 300 cr leadframe plant MoU | reason: no_dateline; Ahmedabad–GIFT City Metro Phase-2B gazette backing | reason: no_dateline; Just Ahmedabad listings (Rs 32.47 cr drainage, stray cattle, flight cancellations, events) | reason: no_dateline; Specific city temperature figures from DeshGujarat weather report | reason: uncorroborated (single non-official source)]
+sections_empty: [Business & Economy, Infrastructure & Development]
+corpus_staleness_warning: false
+email_delivery: sent
+notes: deshgujarat.com, sandesh.com, gujaratfirst.com blocked by session network policy (WebFetch ENOTFOUND); research relied on search snippets only.
