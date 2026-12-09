@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-09
+window: 2026-12-07 → 2026-12-09
+queries: ["Gujarat news 2026-12-09", "Gujarat government announcement December 9 2026", "Ahmedabad news December 8 2026", "Gujarat news December 2026 (extended)", "GIFT City OR Dholera OR \"Surat diamond\" OR \"Ahmedabad metro\" December 2026 (extended)", "Gujarat \"December 8, 2026\" OR \"December 7, 2026\" OR \"8 December 2026\" (extended)", "Ahmedabad Metro Phase 2 Sabarmati station opening 2026 (extended)"]
+fetches_failed: [deshgujarat.com, metrorailnews.in — ENOTFOUND, outside session network allowlist]
+items_considered: 9
+items_published: 0
+items_struck: [Pilot Smit Machchhar to get Visisht Gujarat Garima Award (Telangana Today, 2026-11-29) | reason: out_of_window; Leopard dies after attack on farmer Babubhai Popat (Deccan Herald listing) | reason: no_dateline; Drug-case accused shot in leg after snatching police gun (Deccan Herald, 2026-11-29) | reason: out_of_window; Suspected JeM operative held in Vadodara by ATS (2026-11-27) | reason: out_of_window; Notices to 175 hotels / caste signs on vehicles banned | reason: no_dateline; ATS arrests six for ONGC crude theft | reason: no_dateline; Kutch road accident / Chhatral GIDC boiler blast (India TV listing) | reason: no_dateline; Gold rate Gujarat 8 Dec 2026, IBJA 24K ₹1,28,945 (The Open Press) | reason: out_of_scope / uncorroborated (national benchmark, single non-official source); Sabarmati Railway metro station opened 2026-11-28 completing Phase 1 (Wikipedia, conflicting) | reason: out_of_window / no_dateline (also used-rejected for Deep Dive: Wikipedia not dated reporting; Metro Rail News GIFT City extension article unfetchable, ~286 days old)]
+sections_empty: [Top Headlines, Politics & Governance, Business & Economy, Infrastructure & Development, Local News & Culture, Mega-Project Deep Dive]
+corpus_staleness_warning: true (newest retrieved datelines 2026-11-27/29; no in-window Gujarat articles indexed)
+email_delivery: sent
