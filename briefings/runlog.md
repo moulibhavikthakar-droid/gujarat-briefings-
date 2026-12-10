@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-10
+window: 2026-12-08 → 2026-12-10
+queries: ["Gujarat news December 10 2026", "Gujarat government announcement December 2026", "Ahmedabad news 9 December 2026", "GIFT City OR Dholera OR Surat diamond December 2026", "DeshGujarat Gandhinagar CM Bhupendra Patel December 2026", "Gujarat \"December 9, 2026\" OR \"December 8, 2026\" OR \"9 December 2026\"", "deshgujarat.com/2026/12/09 OR deshgujarat.com/2026/12/10 OR deshgujarat.com/2026/12/08", "Gujarat Assembly special session women December 10 2026"]
+items_considered: 20
+items_published: 9
+items_struck: [Ahmedabad dengue cases up 514 | reason: uncorroborated (single live-blog figure, no verified dateline); Ahmedabad Crime Branch busts MD drug factory in Sohna, Haryana | reason: out_of_scope (event in another state); Car vandalised on Ahmedabad Airport Road, one held | reason: out_of_window (incident Dec 7); CM Bhupendra Patel at Patotsav, Ahmedabad | reason: out_of_window (Dec 5–6); Kutch drought relief review meeting at Gandhidham | reason: out_of_window (Dec 6); Ahmedabad min temp 16.8°C | reason: out_of_window (Dec 6); PM Modi four-nation visit from Dec 10 | reason: out_of_scope; Gujarat First preview: Kamrej Sugar Factory AGM / Somnath priests' assembly | reason: no_dateline (snippet-only, garbled details); Sandesh top news Dec 9 | reason: no_dateline (content not retrieved); Late-Nov items (Vadodara ATS JeM detention, 175 hotel notices, caste-sign vehicle ban, drug accused shot) | reason: out_of_window; Surat Diamond Bourse / DREAM City / GIFT City–Dholera real-estate items | reason: out_of_window; Numeric details stripped from published items (135-day WR block, 234 vendors relocated, CBFC "first expansion since 1996", fugitive arrival date Dec 9, 33% reservation, "15 districts") | reason: uncorroborated (single non-official source)]
+sections_empty: [Business & Economy]
+corpus_staleness_warning: true (broad queries returned mostly late-Nov 2026 items; no articles datelined Dec 8 or Dec 10 found; all published items datelined Dec 9. Article pages could not be fetched — deshgujarat.com, thehawk.in, tv9gujarati.com, english.gujaratsamachar.com blocked by session network policy — so datelines verified from publisher URL date paths and search-index metadata)
+email_delivery: sent
