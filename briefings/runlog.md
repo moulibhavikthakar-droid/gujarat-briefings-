@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-11
+window: 2026-12-09 → 2026-12-11
+queries: ["Gujarat news 2026-12-11", "Gujarat government announcement December 10 2026", "Ahmedabad news December 2026", "GIFT City Surat diamond Dholera news December 2026", "Gujarat Assembly women's reservation delimitation resolution December 10 2026", "deshgujarat 2026/12/10 OR 2026/12/09 Gujarat", "Surat Vadodara Rajkot news December 10 2026"]
+note: WebFetch blocked for deshgujarat.com and aninews.in (not in session network allowlist); datelines verified from publisher URL date paths/timestamps; single-source figures dropped
+items_considered: 16
+items_published: 8
+items_struck: [Ahmedabad station Phase-II mega block affecting ~60 trains | reason: out_of_window (DeshGujarat 2026-12-08); Naroda GIDC chemical fire | reason: out_of_window (2026-12-07); Deccan Herald late-Nov items (Vadodara JeM suspect, 175 hotel notices, ONGC crude theft) | reason: out_of_window; Surat woman reunited by Rajkot railway SHE team | reason: no_dateline; Bharuch MP Mansukh Vasava hospitalised | reason: out_of_scope (personal health, low news value; single source); Ahmedabad min temp 16.8°C | reason: uncorroborated (single non-official source); Navy Day demo at Porbandar Dec 16 | reason: uncorroborated; SDB 300/4,000 offices functional and CBIC special notified zone | reason: uncorroborated; 17,000 ration shops / 12 Congress MLAs / 26 legislators / 162 BJP MLAs figures | reason: uncorroborated (numbers dropped, items kept); Engiexpo and concert listings | reason: no_dateline (aggregator listings)]
+sections_empty: [Infrastructure & Development]
+corpus_staleness_warning: false
+email_delivery: sent
