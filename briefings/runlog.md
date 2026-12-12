@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-12
+window: 2026-12-10 → 2026-12-12
+queries: ["Gujarat news 2026-12-12", "Gujarat government announcement December 11 2026", "Ahmedabad news December 12 2026", "GIFT City Surat diamond Dholera news December 2026", "Gujarat \"December 11, 2026\" OR \"11 December 2026\"", "Deesa earthquake 3.3 magnitude Banaskantha December 2026", "Gujarat news December 10 2026 Bhupendra Patel", "Startup Conclave 2026 Mahatma Mandir Gandhinagar 280.56 crore 73 startups", "Ahmedabad Metro Phase 2 GIFT City Gandhinagar status 2026"]
+items_considered: 7
+items_published: 1 (+1 mega-project deep dive: Ahmedabad Metro Phase 2B, reporting dated 2026-02-24)
+items_struck: [Startup Conclave-2026 at Mahatma Mandir on Dec 10, 25 funds pledge Rs 280.56 crore for 73 startups | reason: no_dateline / uncorroborated (single non-official source, seen only as search snippet, fetch blocked); Sandesh Dec 11 roundups: high Ahmedabad air-pollution readings, tanker fire on Ahmedabad-Udaipur highway | reason: no_dateline (URLs lack year, page-age metadata inconsistent, fetch blocked); Gujarat First "what will happen in Gujarat today 11 Dec 2026" agenda preview | reason: no_dateline (content unseen, preview not events); CM Kutch drought/drinking-water review at Gandhidham | reason: no_dateline; Metro Phase 2A airport link Cabinet approval 2026-06-10 and Phase 2B cost figure | reason: uncorroborated (conflicting figures / unidentified source); Deesa quake epicentre village (Somtala vs Dedol) | reason: uncorroborated (sources conflict)]
+sections_empty: [Politics & Governance, Business & Economy, Infrastructure & Development]
+corpus_staleness_warning: true (search index returned mostly pre-December-2026 material; direct fetch of deshgujarat.com, sandesh.com, gujaratfirst.com, etvbharat.com, indianmasterminds.com blocked by session network policy)
+email_delivery: sent
