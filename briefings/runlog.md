@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-13
+window: 2026-12-11 → 2026-12-13
+queries: ["Gujarat news 2026-12-13", "Gujarat government announcement December 12 2026", "Ahmedabad news December 12 2026", "GIFT City OR Dholera OR Surat diamond news December 2026", "Visnagar Mehsana gurdwara demolition Gujarat December 2026", "Gujarat gurdwara Visnagar demolished official suspended Sikh community reconstruction", "Gujarat news December 11 2026 Surat Vadodara Rajkot", "seven Gujarat airports bomb threat emails December 2026", "Gujarat CM Bhupendra Patel December 12 2026", "Vibrant Gujarat Summit 2027 roadshow Mumbai Bhupendra Patel December 2026", "Gujarat Assembly session December 11 2026 bill passed", "Mumbai Ahmedabad bullet train Gujarat progress December 2026", "Gujarat cold wave IMD Ahmedabad Naliya temperature December 12 2026", "Vaishnaw bullet train \"late 2027\" first service Surat Bilimora"]
+items_considered: 12
+items_published: 3 (+1 mega-project deep dive)
+items_struck: [Gujarat Assembly ratifies Constitution (132nd Amendment) Bill on women's quota/delimitation | reason: out_of_window (special session 2026-12-10); CM Patel opens 'Kahani Bharat Ki' series | reason: out_of_scope (held in New Delhi); Vibrant Gujarat 2027 Mumbai roadshow | reason: out_of_window (2026-09-03) and out_of_scope; Kutch drought review at Gandhidham | reason: out_of_window (2026-12-06); Vallabh Sadan Patotsav attended by CM | reason: out_of_window (2026-12-06); Gujarat govt "three times more land" for Visnagar gurdwara | reason: uncorroborated (party official's claim only); Dy CM Sanghavi bhoomi pujan + BJP/Sikh protocol dispute details | reason: uncorroborated (could not tie to a specific retrieved document; fetches blocked); airport threat specifics (AAI recipient, full airport list, BTAC non-specific rating, sender trace) | reason: uncorroborated (aggregator-only, could not verify article text); Ahmedabad station 135-day mega block for HSR | reason: no_dateline / uncorroborated (single blog source); Surat–Bilimora traction energised 2026-11-20 | reason: uncorroborated; Kiran Gems exit from Surat Diamond Bourse | reason: no_dateline; Gujarat cold-wave temperatures | reason: no_dateline (no 2026-12 report retrieved)]
+sections_empty: [Business & Economy, Infrastructure & Development]
+corpus_staleness_warning: true (search index returned very little dated 2026-12-11→13; WebFetch blocked for deshgujarat.com, theprint.in, asianetnews, socialnews.xyz, kiosknews.app by session network policy, so datelines were verified from search-result metadata/URLs only)
+email_delivery: sent
