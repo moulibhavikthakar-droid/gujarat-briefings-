@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-16
+window: 2026-12-14 → 2026-12-16
+queries: ["Gujarat news December 16 2026", "Gujarat government announcement December 15 2026", "Ahmedabad news December 15 2026", "GIFT City OR Dholera OR Surat diamond news December 2026", "Gujarat 11-member committee national parks wildlife sanctuaries quarterly review Management Effectiveness Evaluation", "deshgujarat.com 2026/12/15 OR 2026/12/14 Gujarat", "Bhupendra Patel Gandhinagar December 14 2026", "Namo Shakti Expressway 410 km alignment approved 37,572 crore", "Gujarat anti-drug drive 93 illegal properties demolished 740 NDPS cases", "Gujarat cold wave 6.1 degrees Naliya season lowest December 2026", "Surat Hazira heavy vehicles restricted January 31 canal culvert widening", "Surat Municipal Corporation Hazira heavy vehicle ban Anjani Industries culvert December 2026", "Jio Smart School programme Gujarat launch"]
+items_considered: 11
+items_published: 5
+items_struck: [Gujarat cold snap, season-low 6.1°C at Naliya | reason: uncorroborated (location and figure only from a low-quality local directory site; DeshGujarat headline gives no station; no IMD bulletin retrieved); Surat–Hazira restriction dates 15 Dec 2026–31 Jan 2027 | reason: uncorroborated (single non-official source; the restriction itself was published without dates); Surat Diamond Bourse seeks state incentives | reason: out_of_window (dated 2026-12-10); CM inaugurates Startup Conclave-2026 / women's-quota resolution | reason: out_of_window (dated 2026-12-10); US tariff threat to Surat diamond sector | reason: out_of_window (dated 2026-12-03); Chhatral GIDC boiler blast, Bhavnagar SUV crash | reason: no_dateline; Sandesh top-10 roundup (Dwarka death, Ahmedabad gaming scam) | reason: no_dateline; Surat creek desilting (DeshGujarat 15 Dec) | reason: no_dateline (headline only seen; contents not retrieved)]
+sections_empty: [Local News & Culture]
+corpus_staleness_warning: false
+email_delivery: sent
+note: WebFetch blocked for deshgujarat.com, newsable.asianetnews.com and bhaskarlive.in (hosts are not on the session's network allowlist); datelines were verified from URL date paths and search results.
