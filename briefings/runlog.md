@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-17
+window: 2026-12-15 → 2026-12-17
+queries: ["Gujarat news 2026-12-17", "Gujarat government announcement December 16 2026", "Ahmedabad news December 16 2026", "GIFT City OR Dholera OR Surat diamond December 2026", "Gujarat \"December 16, 2026\" OR \"16 December 2026\" OR \"December 17, 2026\"", "Namo Shakti Expressway Deesa Pipavav cabinet approves 37,572 crore", "Atlanta Electricals GETCO letter of intent 127 power transformers", "Visnagar gurdwara demolition Punjab assembly special session December 16", "Surat jewellery showroom gold missing 5.65 crore December 2026", "Somnath temple non-vegetarian sale ban extended January 12", "Ahmedabad airport customs gold smuggling 76 lakh passenger arrested December 2026", "Gujarat impact fee unauthorised construction regularisation deadline extended six months December 2026", "Gujarat cold wave IMD Ahmedabad Naliya temperature December 16 2026", "GIFT City IFSCA news December 15 2026"]
+items_considered: 13
+items_published: 5
+items_struck: [Atlanta Electricals ~₹305 cr GETCO LoI for 127 transformers | reason: uncorroborated; Punjab Assembly special session/resolution on Visnagar gurdwara demolition | reason: out_of_scope (event held in Punjab; demolition itself 8 Dec, out_of_window); Ahmedabad impact-fee regularisation deadline extended 6 months | reason: uncorroborated / no_dateline (only 2024 extensions found); Naliya 6.1°C cold-wave figures | reason: no_dateline; IFSCA ODI norms circular | reason: out_of_window (11 Dec); Luxembourg CSSF on EU funds via GIFT City distributors | reason: out_of_scope (foreign regulator statement; underlying IFSCA change Sept 2026); GIFT City 37th in GFCI 40 | reason: no_dateline; IFSCA container-leasing consultation | reason: out_of_window (1 Dec)]
+sections_empty: []
+corpus_staleness_warning: true (generic date queries returned stale/undated pages; WebFetch blocked for deshgujarat.com, sandesh.com, tv9gujarati.com, tradingview.com, inshorts.com — verification relied on search-result datelines/URL dates)
+email_delivery: sent
