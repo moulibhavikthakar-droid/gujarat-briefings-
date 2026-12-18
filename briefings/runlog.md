@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-18
+window: 2026-12-16 → 2026-12-18
+queries: ["Gujarat news 2026-12-18", "Gujarat government announcement December 17 2026", "Ahmedabad news December 17 2026", "GIFT City Surat diamond Dholera news December 2026", "Gujarat December 16 2026 deshgujarat", "deshgujarat 2026/12/17 Gujarat", "Gujarat news December 18 2026 Surat Rajkot Vadodara", "122 MoUs Gujarat Vibrant Gujarat 2027 signed Gandhinagar", "Gujarat unauthorised construction regularisation GRUDA deadline extended six months December 2026", "PM Modi Vibrant Gujarat Global Summit January 10 2027 Mahatma Mandir inaugurate"]
+items_considered: 14
+items_published: 4
+items_struck: [Gujarat signs 122 MoUs ahead of VGGS 2027 | reason: uncorroborated (single non-official source; figures don't reconcile with 21 + 32 batch counts elsewhere); KP Group 1 GW AI-ready data centre | reason: uncorroborated; Traffic restrictions near Narendra Modi Stadium on Dec 19 for India–Sri Lanka match | reason: uncorroborated (no official notice retrieved); Gujarat HC extends non-veg sale ban near Somnath | reason: no_dateline (no article URL retrieved); Upleta 66 KV pole collapse (Sandesh roundup) | reason: no_dateline (snippet-only, article not retrieved); Rander, Surat desi liquor den raid (Sandesh roundup) | reason: no_dateline (snippet-only); Ekta Kapoor office firing – Rajkot suspect arrested in Jaipur | reason: out_of_scope (event in Mumbai); Transfer of two IPS officers and one DySP | reason: no_dateline (no article retrieved); Gujarat lab-grown diamond policy | reason: out_of_window (2026-12-12); Gujarat four-year development report | reason: out_of_window (2026-12-15); 32 MoUs signed Dec 11 | reason: out_of_window; Rayzon Solar / 870 MW BESS / Tata Power Mundra / BASF Dahej / Kutch cyber fraud arrest | reason: out_of_window (≤2026-12-11)]
+sections_empty: [Business & Economy, Infrastructure & Development]
+corpus_staleness_warning: true (general queries surfaced mostly items dated ≤2026-12-12; deshgujarat.com not reachable for direct fetch from this environment — network allowlist)
+email_delivery: sent
