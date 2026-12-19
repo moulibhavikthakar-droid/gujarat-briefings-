@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-19
+window: 2026-12-17 → 2026-12-19
+queries: ["Gujarat news December 18 2026", "Gujarat government announcement 2026-12-19", "Ahmedabad news 19 December 2026", "DeshGujarat December 2026 Bhupendra Patel", "Gujarat December 17 2026 OR December 18 2026 Surat Vadodara Rajkot", "GIFT City Dholera Ahmedabad metro Surat diamond December 2026", "Ahmedabad Metro Phase 2 Sabarmati station opened November 2026"]
+items_considered: 8
+items_published: 0 (plus 1 Mega-Project Deep Dive: Ahmedabad Metro, reporting dated 2026-11-28)
+items_struck: [Surat Stallions first team into Gujarat Kabaddi League semi-finals, Vadodara (Tribune) | reason: no_dateline (search snippet only; tribuneindia.com fetch blocked by network policy, year unverified); Ahmedabad gold rate Dec 17 (bundle.app) | reason: no_dateline (year unverified) / out_of_scope (routine price listing); Patel Kutch drought review, Gandhidham | reason: out_of_window (Dec 5–6); BharatKool Chapter-3 closing ceremony, Ahmedabad | reason: out_of_window (Dec 6); Rs 7.50 crore Surat projects at Gujarat Gaurav Diwas (Indian Masterminds) | reason: out_of_window (Dec 13) / uncorroborated; Gutkha/paan masala ban extension (Business Standard topic page) | reason: out_of_window; Postal restructuring, new Surat region (Just Rajkot) | reason: no_dateline; Dholera airport opening Dec 2026 (Wikipedia infobox) | reason: no_dateline / uncorroborated (conflicting dates)]
+sections_empty: [Top Headlines, Politics & Governance, Business & Economy, Infrastructure & Development, Local News & Culture]
+corpus_staleness_warning: true (search index returned mostly items from Nov/early Dec 2026 or older; deshgujarat.com and tribuneindia.com unreachable from this session's network policy, so no article-level datelines could be verified)
+email_delivery: sent
