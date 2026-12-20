@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-20
+window: 2026-12-18 → 2026-12-20
+queries: ["Gujarat news 2026-12-19", "Gujarat government announcement December 19 2026", "Ahmedabad news December 20 2026", "GIFT City OR Surat diamond OR Dholera news December 2026", "deshgujarat December 19 2026", "Khoraj Sanand GIDC industrial estate land acquisition 2.88 hectares", "Gujarat ATS terror suspects chats temples railway tracks December 2026", "Vibrant Gujarat 2027 122 MoUs signed Bhupendra Patel December 16 2026", "Gujarat cold Nalia 9.5 degrees December 19 2026", "Gujarat news December 18 2026 Surat Vadodara Rajkot"]
+note: WebFetch could not resolve any news host (sandesh.com, tv9gujarati.com, indiashippingnews.com, deshgujarat.com not in session network allowlist); verification relied on search-result snippets plus URL/headline datelines. Numeric details lacking a second source were dropped from published items (Khoraj 2.88 ha; Anand bribe Rs 3,000).
+items_considered: 14
+items_published: 4
+items_struck: [Gujarat signs 122 MoUs ahead of Vibrant Gujarat 2027 | reason: out_of_window (DeshGujarat 2026-12-17; total also conflicts with 103 per Indian Masterminds); 2030 Commonwealth Games official website launch | reason: no_dateline; Nalia coldest at 9.5°C | reason: uncorroborated (no in-window source; figure matches a 2025 report); Rs 9.50 lakh robbery in Padra, Vadodara | reason: uncorroborated / no_dateline (summary-only, article not retrieved); Talati special allowance hike | reason: no_dateline / uncorroborated; PE teacher recruitment rules, 10-day application window | reason: uncorroborated; AMTS-BRTS 1,138 accidents / 45 deaths | reason: uncorroborated; Mehsana temple assistant priest road-accident death | reason: uncorroborated; Bhavnagar bank-account renting network probe | reason: uncorroborated; BJP national executive in Delhi attended by Gujarat CM | reason: out_of_scope; Becharaji egg-row assault commentary | reason: out_of_scope (social-media commentary on an earlier incident; no in-window event); Surat Diamond Bourse seeks state incentives | reason: out_of_window (2026-12-10); Ahmedabad–GIFT City Metro Phase-2B gazette | reason: no_dateline]
+sections_empty: [Infrastructure & Development]
+corpus_staleness_warning: false
+email_delivery: sent
