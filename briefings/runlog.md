@@ -7,3 +7,13 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-21
+window: 2026-12-19 → 2026-12-21
+queries: ["Gujarat news 2026-12-21", "Gujarat government announcement December 20 2026", "Ahmedabad news December 20 2026", "GIFT City Surat diamond Dholera news December 2026", "Gujarat Bhupendra Patel December 19 2026", "Surat Vadodara Rajkot news 20 December 2026", "Gujarat Gandhinagar Ahmedabad \"December 20, 2026\"", "Ahmedabad trader kidnapped closed-body tempo robbed assaulted old dispute", "Narendra Modi Stadium betting India Sri Lanka ODI man caught Ahmedabad December 2026", "Gujarat Rajya Sanskrit Board Yojana Siddhi Bhupendra Patel"]
+items_considered: 12
+items_published: 1 (+ GIFT City deep dive as background)
+items_struck: [Gujarat extends deadline for regularisation of unauthorised constructions by six months | reason: out_of_window (Dec 16); CM opens Gujarat AI Summit at GIFT City / 7.5 GW data centre plan | reason: out_of_window (Dec 16-17; used only as dated deep-dive background, 7.5 GW figure omitted as single-source); CM launches 78 works worth Rs 212.81 crore in Anand | reason: out_of_window (Dec 17-18); Punjab CM seeks Gujarat CM's dismissal over Mehsana gurdwara demolition | reason: out_of_window (Dec 16); Gujarat plans lab-grown diamond policy | reason: out_of_window (Dec 12); Sandesh Bharuch-Ankleshwar institutions upgrade Rs 200 crore | reason: out_of_window (Dec 18); Mandvi LCB liquor seizure / HTAT results / Vadodara hospital emergency care | reason: out_of_window (Dec 17); Ahmedabad trader kidnapped in closed-body tempo | reason: no_dateline (listing-page date only; article not retrievable); Ahmedabad car rental scam | reason: no_dateline (listing-page only); man caught betting on India-Sri Lanka ODI at Narendra Modi Stadium | reason: no_dateline (listing-page only; no corroborating article found); BSF rejects Pakistan civilian-killing claim on Punjab border | reason: out_of_scope]
+sections_empty: [Politics & Governance, Business & Economy, Infrastructure & Development]
+corpus_staleness_warning: true (search index mostly surfaced items up to Dec 17-18; direct fetches of deshgujarat.com, aninews.in, english.gujaratsamachar.com blocked by session network policy)
+email_delivery: sent
