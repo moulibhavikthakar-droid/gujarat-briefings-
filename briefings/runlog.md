@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-22
+window: 2026-12-20 → 2026-12-22
+queries: ["Gujarat news 2026-12-22", "Gujarat government announcement Bhupendra Patel December 21 2026", "Ahmedabad Surat Vadodara Rajkot news December 21 2026", "GIFT City Dholera Ahmedabad metro Surat diamond December 2026", "Viksit Gujarat Semiconductor Policy 2.0 launch (2 queries)", "DeshGujarat 2026/12/21", "DeshGujarat 2026/12/20", "Gujarat police court accident Ahmedabad Surat Kutch 21 December 2026", "PIB Gujarat Gandhinagar press release 20 December 2026", "Surat mishap / Ichhapore GIDC fire (2 queries)", "Ajay Brahmbhatt Gujarat BJP president", "Amraiwadi Gujarat Housing Board demolition", "Saarthi Studios GIFT City GCC", "Amrit Bharat Express Bhuj", "India Sri Lanka T20 Rajkot", "Keshod airport runway extension", "Commonwealth Games 2030 Ahmedabad cost", "Morbi wall tiles shutdown", "Nandelav Bridge Bharuch Dahej road", "Gopal Italia Visavadar office fire"]
+items_considered: 24
+items_published: 9
+items_struck: [Two Amrit Bharat trains for Bhuj | reason: out_of_window (announced 2026-12-19); Rajkot/Ahmedabad temperatures | reason: out_of_window (2026-12-19); High Court dog-accident compensation ruling | reason: out_of_window (2026-12-19); Book on four years of CM's tenure | reason: out_of_window (2026-12-13); Keshod Airport progress 68.5%/48.45% | reason: uncorroborated; Bharuch-Dahej road curbs to Jan 15 | reason: uncorroborated; GMRC spaces at 22 metro stations | reason: uncorroborated; Surat power fuel surcharge 10.83% | reason: uncorroborated; Narendra Modi Stadium ODI attendance 95,803 | reason: uncorroborated; Nalsarovar 100 boats | reason: uncorroborated; Vadodara container truck fire, four SUVs | reason: uncorroborated; Anand ASI Rs 3,000 bribe | reason: uncorroborated; Israeli project manager's death at Polo Forest | reason: uncorroborated; TCGL trains 50+ students | reason: uncorroborated; Kokilaben Ambani Somnath visit | reason: uncorroborated]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+verification_note: Article pages could not be opened (network policy blocked deshgujarat.com, etvbharat.com, indianopinion.org; indianexpress.com and timesofindia.indiatimes.com could not be fetched). Claims and datelines were checked against search-result summaries/excerpts and dates embedded in article URLs, not full article text. For some second sources the exact publication date was not individually seen.
