@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-23
+window: 2026-12-21 → 2026-12-23
+queries: ["Gujarat news 22 December 2026", "Gujarat government announcement Bhupendra Patel December 22 2026", "Ahmedabad news December 22 2026", "GIFT City Dholera Surat diamond industry December 2026", "Gujarat cold wave IMD Ahmedabad Naliya temperature 22 December 2026", "DeshGujarat 2026/12/22", "deshgujarat 2026/12/23", "Gujarat Semiconductor Policy 2.0 (4 variants)", "Gujarat Greenergy Summit Gandhinagar December 22 2026", "Ahmedabad Metro OR bullet train OR Khavda December 21 2026", "Ajay Brahmbhatt Gujarat BJP president (2 variants)", "SK Langa former Gandhinagar collector convicted", "Gopal Italia office arson AAP workers arrested", "Nehrunagar Iskcon double-decker flyover AMC", "Gujarat High Court DJ trucks noise pollution", "Dehgam boy electrocuted kite farm wire", "CBI court Ahmedabad Rs 8.73 crore bank fraud", "GIFT City GCC top 10 centres 12,000 professionals", "Kutch Rajkot Surat Vadodara news December 21 2026", "India vs Sri Lanka T20I Rajkot result 22 December 2026"]
+items_considered: 21
+items_published: 13
+items_struck: [Seven-year-old electrocuted in Dehgam taluka | reason: uncorroborated (single outlet, casualty); Gujarat Greenergy Summit remarks, 305 MoUs / 5.6 lakh jobs | reason: no_dateline / uncorroborated; Nehrunagar-Iskcon flyover cost Rs 750-800 crore (figure only) | reason: uncorroborated; Langa fine amount (figure only) | reason: uncorroborated (outlets conflict, Rs 10 lakh vs Rs 20 lakh); Semiconductor policy 75%/50% land subsidy split (figures only) | reason: uncorroborated (outlets conflict); Surat elephant tusks seizure, Rs 30 lakh | reason: uncorroborated; Surat industries fuel surcharge protest | reason: out_of_window (2026-12-20); Mumbai-Ahmedabad HSR progress review | reason: out_of_window (2026-12-18)]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+notes: article pages could not be opened (WebFetch blocked by the environment's network policy for deshgujarat.com and aninews.in; no other hosts tried). Claims and datelines were checked against search-result text and dates in article URLs, not the full articles. Some secondary sources (Deccan Herald, Gujarat Samachar, Sandesh, Bombay Samachar, airnews.in, Telangana Today) had no article-level date visible and were used only as corroboration.

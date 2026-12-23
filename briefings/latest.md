@@ -1,21 +1,22 @@
-🗓️ Gujarat Daily Briefing | 2026-09-27
+🗓️ Gujarat Daily Briefing | 2026-12-23
 
 **Top Headlines:**
-• Congress and BJP finalized candidate lists for the Gandhinagar Municipal Corporation civic polls as nominations closed; Congress's second list added 16 candidates, taking its total to 35 (Gandhinagar) (TV9 Gujarati / TheHawk.in, Sept 26, 2026)
-• A three-day nationwide bank strike (Sept 28–30) called by the United Forum of Bank Unions will hit Gujarat hard: over 1 lakh employees across 16 banks and roughly 5,400 branches statewide, with about 30,000 employees in Ahmedabad alone (Ahmedabad and statewide) (Indian Masterminds / Gujarat Samachar, Sept 25–27, 2026)
-• The Ambaji Bhadarvi Poonam Mahamela drew record crowds as it entered its final days, with 3.72 lakh devotees recorded on Day 6 alone (Ambaji, Banaskantha district) (Sandesh, Sept 25–26, 2026)
-• GIFT City marked World Tourism Day with Deputy CM Harsh Sanghavi discussing plans to grow Gujarat's tourism sector (Gandhinagar) (Gujarat First, Sept 27, 2026)
+• The BJP named Ajay Brahmbhatt as its Gujarat president on December 21, replacing Jagdish Vishwakarma; he formally takes charge on December 25 at the party's state headquarters, Shri Kamalam, in Koba (Gandhinagar) (DeshGujarat, Dec 22, 2026)
+• Chief Minister Bhupendra Patel launched the Viksit Gujarat Semiconductor Policy 2.0 on December 21 (Gandhinagar) (ANI / DeshGujarat, Dec 21, 2026)
+• Former Gandhinagar Collector S.K. Langa was convicted and sentenced to seven years in prison over a ₹1 crore bribe in the Pethapur government land case (Gandhinagar) (ETV Bharat / Gujarat Samachar / Deccan Herald, verdict Dec 22, 2026)
+• Police arrested three AAP-linked men over the December 20 fire at AAP MLA Gopal Italia's Visavadar office, alleging it was staged to frame a suspended party leader (Junagadh district) (DeshGujarat / IANS, Dec 22, 2026)
+• India beat Sri Lanka by five wickets in the first T20I at the Niranjan Shah Stadium on December 22 (Rajkot) (VAVEL / Telangana Today, match Dec 22, 2026)
 
 **Key Sections:**
-🏛️ Politics & Governance — Nomination filing for the 44-seat, 11-ward Gandhinagar Municipal Corporation closed on September 26; BJP and Congress completed their candidate slates, with Congress's second list of 16 names bringing its total to 35 (TV9 Gujarati; TheHawk.in, Sept 26, 2026).
+🏛️ Politics & Governance — Chief Minister Bhupendra Patel will chair the monthly State SWAGAT public grievance session on December 24 (ANI, Dec 22, 2026). The Gujarat High Court directed Ahmedabad police to act against DJ trucks causing noise pollution and sought an action-taken report by January 27 (DeshGujarat, Dec 22, 2026; Bombay Samachar).
 
-💼 Business & Economy — The United Forum of Bank Unions' three-day strike (Sept 28–30) over a five-day banking week demand is expected to shut roughly 5,400 branches and affect over 1 lakh public-sector bank employees across 16 banks in Gujarat, with about 30,000 in Ahmedabad; private lenders (ICICI, HDFC, Axis) and cooperative banks will operate normally, and SLBC-Gujarat has urged customers to complete transactions in advance (Indian Masterminds; Gujarat Samachar; Upstox, Sept 25–27, 2026). Separately, GIFT City hosted a World Tourism Day event on September 27 with Deputy CM Harsh Sanghavi (Gujarat First, Sept 27, 2026).
+💼 Business & Economy — Under the new semiconductor policy, combined central and state assistance for approved projects can reach up to 75%, covering capital and operational expenditure; Dholera is to be developed as a 'Semicon City' and Sanand as a packaging hub (ANI / ETV Bharat, Dec 21, 2026). GIFT City's ten largest global capability centres now employ around 12,000 professionals, according to media reports (DeshGujarat, Dec 22, 2026; airnews.in). A CBI court in Ahmedabad sentenced two company directors to three years' rigorous imprisonment in a ₹8.73 crore Canara Bank fraud case (DeshGujarat / IANS, Dec 22, 2026).
 
-🏗️ Infrastructure & Development — No verified updates in the last 48 hours.
+🏗️ Infrastructure & Development — The Ahmedabad Municipal Corporation is moving ahead with a double-decker flyover from Nehrunagar to Iskcon; the feasibility study is complete and cost estimation is under way (DeshGujarat, Dec 22, 2026). Traffic restrictions on the Bharuch–Dahej road have been extended until January 15 (DeshGujarat, Dec 21, 2026).
 
-🌍 Local News & Culture — The Ambaji Bhadarvi Poonam Mahamela in Banaskantha district drew 3.72 lakh devotees on its sixth day (Sept 25) as the seven-day fair entered its final stretch, with cumulative attendance running into the tens of lakhs (Sandesh; Organiser; GSTV, Sept 25–26, 2026). IMD's Ahmedabad centre forecast light-to-moderate rain and thundershowers at isolated places in South Gujarat districts, including Surat, Vadodara, Tapi, Dang and Narmada, for September 27 (IMD Ahmedabad state forecast, issued Sept 26, 2026).
+🌍 Local News & Culture — Naliya in Kutch was the state's coldest location at 11°C on the night of December 20, with minimum temperatures below 15°C in several cities (DeshGujarat, Dec 21, 2026; Sandesh). In Ahmedabad, Shani Dev Temple Road and the road linking Arjun Ashram to the railway overbridge are closed from December 22 to January 5 (DeshGujarat, Dec 22, 2026).
 
 **Brief Summary:**
-Gujarat's news cycle this window was shaped by two converging civic events — finalized candidate lists for the Gandhinagar Municipal Corporation polls and a looming three-day bank strike — alongside the closing days of the Ambaji Bhadarvi Poonam Mahamela, which drew lakhs of pilgrims to Banaskantha district. GIFT City also marked World Tourism Day, underscoring Gujarat's push to expand its tourism sector.
+A change of leadership at the Gujarat BJP and a new state semiconductor policy led the news, alongside court verdicts in the Pethapur land and Canara Bank cases. Police allege the fire at Gopal Italia's office was staged, while Rajkot hosted an Indian win over Sri Lanka.
 
-**Sources consulted:** TV9 Gujarati, TheHawk.in, Indian Masterminds, Gujarat Samachar, Upstox, Zeebiz, Sandesh, Organiser, GSTV, Gujarat First, IMD Ahmedabad (mausam.imd.gov.in)
+**Sources consulted:** DeshGujarat, ANI, IANS (via TheHawk.in), ETV Bharat, Gujarat Samachar, Deccan Herald, airnews.in, Bombay Samachar, Sandesh, VAVEL, Telangana Today
