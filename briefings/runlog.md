@@ -7,3 +7,15 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-24
+window: 2026-12-22 → 2026-12-24
+queries: ["Gujarat news December 23 2026", "Gujarat government announcement Bhupendra Patel December 23 2026", "Ahmedabad news 24 December 2026", "Surat Rajkot Vadodara news 22 December 2026", "GIFT City Dholera SIR Ahmedabad metro news December 2026", "DeshGujarat December 23 2026 Ahmedabad Gandhinagar project crore", "Rajkot horse show / Vadodara houses and bridges", "Kankaria Carnival December 25 2026 inauguration", "Surat diamond industry December 23 2026", "deshgujarat.com 2026/12/23", "Surat Diamond Bourse brokers call off strike", "Vadodara Vishwamitri riverfront", "Gujarat SWAGAT December 24 2026", "Kankaria Carnival police security December 23", "Vadodara 6,000 PM Awas houses", "Gujarat cold wave IMD December 23 2026", "Gujarat groundnut MSP procurement", "Gujarat 3,000 notaries", "DRI Mundra IGST refund fraud", "Taranga Hill-Ambaji-Abu Road rail line", "AMC east-west corridor", "Gujarat Aerospace and Defence Policy", "Mokhadi Hafeswar Narmada cruise terminal"]
+items_considered: 22
+items_published: 11
+items_struck: [Gujarat Semiconductor Policy 2.0 launch | reason: out_of_window (Dec 21); Bagodara-Dhandhuka corridor ₹1,186 crore | reason: out_of_window (Dec 18); DRI ₹5,000-crore tobacco export scam at Mundra | reason: out_of_window (Dec 18); India-US trade deal boost for Surat diamonds | reason: out_of_window (Dec 15); cold wave minimum temperatures | reason: no_dateline / conflicting figures; Vadodara 6,000 houses and 11 bridges | reason: uncorroborated (Loktej only); Abu Road-Ambaji-Taranga Hill rail progress figures | reason: uncorroborated (DeshGujarat only); AMC 1,449 leaseholder notices | reason: uncorroborated; Law Garden stall rent recovery | reason: uncorroborated; Tanishq showroom ₹25.44 lakh jewellery fraud | reason: uncorroborated; boy's death from kite string on power line, Chhota Udepur | reason: uncorroborated (casualty, single source)]
+figures_omitted_as_single_source: [Vadodara riverfront ₹10 crore / 1.5 km; AMC East-West Corridor ₹153.91 crore / 10.30 km and meeting date; Kankaria police and CCTV counts (sources conflict on CCTV)]
+sections_empty: []
+corpus_staleness_warning: true (broad queries mostly returned undated or older pages)
+verification_limit: article pages could not be opened (deshgujarat.com and www.aninews.in blocked by the session's network settings); claims were checked against search-result extracts, and datelines against dates in article URLs or extracts. Loktej, Akila News, Punjab Kesari, PSU Watch and Gujarat Samachar corroborate, but their exact article dates were not confirmed.
+email_delivery: sent

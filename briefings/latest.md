@@ -1,21 +1,22 @@
-🗓️ Gujarat Daily Briefing | 2026-09-27
+🗓️ Gujarat Daily Briefing | 2026-12-24
 
 **Top Headlines:**
-• Congress and BJP finalized candidate lists for the Gandhinagar Municipal Corporation civic polls as nominations closed; Congress's second list added 16 candidates, taking its total to 35 (Gandhinagar) (TV9 Gujarati / TheHawk.in, Sept 26, 2026)
-• A three-day nationwide bank strike (Sept 28–30) called by the United Forum of Bank Unions will hit Gujarat hard: over 1 lakh employees across 16 banks and roughly 5,400 branches statewide, with about 30,000 employees in Ahmedabad alone (Ahmedabad and statewide) (Indian Masterminds / Gujarat Samachar, Sept 25–27, 2026)
-• The Ambaji Bhadarvi Poonam Mahamela drew record crowds as it entered its final days, with 3.72 lakh devotees recorded on Day 6 alone (Ambaji, Banaskantha district) (Sandesh, Sept 25–26, 2026)
-• GIFT City marked World Tourism Day with Deputy CM Harsh Sanghavi discussing plans to grow Gujarat's tourism sector (Gandhinagar) (Gujarat First, Sept 27, 2026)
+• The Centre approved the purchase of 5 lakh tonnes of groundnut from Gujarat farmers at minimum support price, worth an estimated ₹3,758.50 crore [Statewide] (DeshGujarat / Punjab Kesari, Dec 23, 2026)
+• Gujarat will appoint 3,000 new notaries, with online applications opening December 28 [Statewide] (ANI / IANS, Dec 23, 2026)
+• The Directorate of Revenue Intelligence is probing a suspected export tax-refund fraud at Mundra Port after 11 containers declared to hold about 270 tonnes of goods were found to contain about 26 kg of noodles; the probe extends to about ₹65 crore of earlier refund claims [Mundra, Kutch] (Business Today / DeshGujarat, Dec 23, 2026)
+• Surat's diamond brokers called off their strike after a meeting at the Surat Diamond Bourse, but said their demand for a single unified market stands [Surat] (DeshGujarat / Akila News, Dec 22, 2026)
+• Gujarat is preparing a dedicated aerospace and defence policy, to be unveiled at the Vibrant Gujarat Global Summit 2027 [Statewide] (IANS, Dec 22, 2026; DeshGujarat, Dec 23, 2026)
 
 **Key Sections:**
-🏛️ Politics & Governance — Nomination filing for the 44-seat, 11-ward Gandhinagar Municipal Corporation closed on September 26; BJP and Congress completed their candidate slates, with Congress's second list of 16 names bringing its total to 35 (TV9 Gujarati; TheHawk.in, Sept 26, 2026).
+🏛️ Politics & Governance — Chief Minister Bhupendra Patel is scheduled to chair the monthly State SWAGAT public grievance session in Gandhinagar on December 24 (ANI, citing the Chief Minister's Office, Dec 22, 2026). The seven-day notary application window closes on January 3, 2027 (ANI / IANS, Dec 23, 2026).
 
-💼 Business & Economy — The United Forum of Bank Unions' three-day strike (Sept 28–30) over a five-day banking week demand is expected to shut roughly 5,400 branches and affect over 1 lakh public-sector bank employees across 16 banks in Gujarat, with about 30,000 in Ahmedabad; private lenders (ICICI, HDFC, Axis) and cooperative banks will operate normally, and SLBC-Gujarat has urged customers to complete transactions in advance (Indian Masterminds; Gujarat Samachar; Upstox, Sept 25–27, 2026). Separately, GIFT City hosted a World Tourism Day event on September 27 with Deputy CM Harsh Sanghavi (Gujarat First, Sept 27, 2026).
+💼 Business & Economy — A joint committee of Surat Diamond Bourse and broker association representatives will work on a permanent solution to the dispute over whether trading should centre on Mahidharpura or the bourse (DeshGujarat, Dec 22, 2026).
 
-🏗️ Infrastructure & Development — No verified updates in the last 48 hours.
+🏗️ Infrastructure & Development — The Mokhadi terminal on the Narmada cruise circuit is complete, and the Hafeswar terminal in Chhota Udepur district is due by December 2027 (DeshGujarat, Dec 23, 2026; PSU Watch). In Vadodara, work on a gabion wall has begun for a new riverfront stretch along the Vishwamitri (DeshGujarat, Dec 23, 2026). The Ahmedabad Municipal Corporation is to consider the first phase of an East-West Corridor from Ognaj to Dadhichi Bridge (DeshGujarat, Dec 23, 2026).
 
-🌍 Local News & Culture — The Ambaji Bhadarvi Poonam Mahamela in Banaskantha district drew 3.72 lakh devotees on its sixth day (Sept 25) as the seven-day fair entered its final stretch, with cumulative attendance running into the tens of lakhs (Sandesh; Organiser; GSTV, Sept 25–26, 2026). IMD's Ahmedabad centre forecast light-to-moderate rain and thundershowers at isolated places in South Gujarat districts, including Surat, Vadodara, Tapi, Dang and Narmada, for September 27 (IMD Ahmedabad state forecast, issued Sept 26, 2026).
+🌍 Local News & Culture — Rajkot hosts the two-day Ashwa Show on December 24–25, with over 190 riders, including 50 women, due to take part (DeshGujarat, Dec 23, 2026; Loktej). Ahmedabad police have prepared a security plan for the Kankaria Carnival, which runs December 25–31 and is expected to draw about 25 lakh visitors (The Open Press, Dec 23, 2026; Gujarat Samachar).
 
 **Brief Summary:**
-Gujarat's news cycle this window was shaped by two converging civic events — finalized candidate lists for the Gandhinagar Municipal Corporation polls and a looming three-day bank strike — alongside the closing days of the Ambaji Bhadarvi Poonam Mahamela, which drew lakhs of pilgrims to Banaskantha district. GIFT City also marked World Tourism Day, underscoring Gujarat's push to expand its tourism sector.
+Support for groundnut farmers and a large notary recruitment lead the state's announcements, while Surat's diamond brokers are back at work with their core dispute unresolved. Investigators are examining suspected refund fraud at Mundra Port. Rajkot and Ahmedabad are preparing for year-end public events.
 
-**Sources consulted:** TV9 Gujarati, TheHawk.in, Indian Masterminds, Gujarat Samachar, Upstox, Zeebiz, Sandesh, Organiser, GSTV, Gujarat First, IMD Ahmedabad (mausam.imd.gov.in)
+**Sources consulted:** DeshGujarat, ANI, IANS, Business Today, Punjab Kesari, Akila News, PSU Watch, Loktej, The Open Press, Gujarat Samachar
