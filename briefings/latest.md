@@ -1,21 +1,22 @@
-🗓️ Gujarat Daily Briefing | 2026-09-27
+🗓️ Gujarat Daily Briefing | 2026-12-26
 
 **Top Headlines:**
-• Congress and BJP finalized candidate lists for the Gandhinagar Municipal Corporation civic polls as nominations closed; Congress's second list added 16 candidates, taking its total to 35 (Gandhinagar) (TV9 Gujarati / TheHawk.in, Sept 26, 2026)
-• A three-day nationwide bank strike (Sept 28–30) called by the United Forum of Bank Unions will hit Gujarat hard: over 1 lakh employees across 16 banks and roughly 5,400 branches statewide, with about 30,000 employees in Ahmedabad alone (Ahmedabad and statewide) (Indian Masterminds / Gujarat Samachar, Sept 25–27, 2026)
-• The Ambaji Bhadarvi Poonam Mahamela drew record crowds as it entered its final days, with 3.72 lakh devotees recorded on Day 6 alone (Ambaji, Banaskantha district) (Sandesh, Sept 25–26, 2026)
-• GIFT City marked World Tourism Day with Deputy CM Harsh Sanghavi discussing plans to grow Gujarat's tourism sector (Gandhinagar) (Gujarat First, Sept 27, 2026)
+• Ajay Brahmbhatt formally took charge as Gujarat BJP president on December 25, succeeding Jagdish Vishwakarma, with Chief Minister Bhupendra Patel present [Gandhinagar] (DeshGujarat, Dec 25, 2026)
+• The state launched its City Gas Distribution (Expansion and Promotion) Policy, 2026, offering ₹6,000 to PMUY 2.0 beneficiaries and ₹3,000 to other households that surrender LPG connections and switch to piped gas [Gandhinagar / statewide] (ANI; Business Standard, Dec 25, 2026)
+• The Centre extended its directions for Tata Power's Mundra thermal plant to operate until May 31, 2027; they had been due to lapse on December 31, 2026 [Mundra, Kutch] (Business Standard; DeshGujarat, Dec 25, 2026)
+• IMD has warned of a cold wave in isolated parts of Kutch and Saurashtra from December 27 to 29 [Kutch, Saurashtra] (DeshGujarat, Dec 26, 2026; BusinessToday, Dec 25, 2026)
+• The Mumbai–Ahmedabad bullet train project has completed 378 km of viaduct, 19 of 25 bridges and four of eight tunnels, according to Railway Minister Ashwini Vaishnaw [Mumbai–Ahmedabad corridor] (ANI, Dec 24, 2026)
 
 **Key Sections:**
-🏛️ Politics & Governance — Nomination filing for the 44-seat, 11-ward Gandhinagar Municipal Corporation closed on September 26; BJP and Congress completed their candidate slates, with Congress's second list of 16 names bringing its total to 35 (TV9 Gujarati; TheHawk.in, Sept 26, 2026).
+🏛️ Politics & Governance — On Good Governance Day, December 25, the Chief Minister launched several digital government projects, including a revamped website for the Sardar Patel Institute of Public Administration (SPIPA) and an infrastructure monitoring platform (ANI; DeshGujarat, Dec 25, 2026). The state is also preparing a unified land law and considering dropping the separate non-agricultural (NA) clearance for plots in Town Planning schemes (DeshGujarat, Dec 25, 2026).
 
-💼 Business & Economy — The United Forum of Bank Unions' three-day strike (Sept 28–30) over a five-day banking week demand is expected to shut roughly 5,400 branches and affect over 1 lakh public-sector bank employees across 16 banks in Gujarat, with about 30,000 in Ahmedabad; private lenders (ICICI, HDFC, Axis) and cooperative banks will operate normally, and SLBC-Gujarat has urged customers to complete transactions in advance (Indian Masterminds; Gujarat Samachar; Upstox, Sept 25–27, 2026). Separately, GIFT City hosted a World Tourism Day event on September 27 with Deputy CM Harsh Sanghavi (Gujarat First, Sept 27, 2026).
+💼 Business & Economy — Surat Diamond Bourse is due to host what is reported as India's first rough diamond sale on December 29 in its Special Notified Zone, run by UAE-based Star Gems DMCC (DeshGujarat, Dec 25, 2026). Pipavav shipbuilder Swan Defence won an order from Norway's Wilson ASA for four methanol-ready cargo vessels (DeshGujarat, Dec 25, 2026).
 
-🏗️ Infrastructure & Development — No verified updates in the last 48 hours.
+🏗️ Infrastructure & Development — The new gas policy aims to extend piped natural gas coverage to all talukas (ANI, Dec 25, 2026). On the bullet train, the minister's update put viaduct completion at 378 km (ANI, Dec 24, 2026).
 
-🌍 Local News & Culture — The Ambaji Bhadarvi Poonam Mahamela in Banaskantha district drew 3.72 lakh devotees on its sixth day (Sept 25) as the seven-day fair entered its final stretch, with cumulative attendance running into the tens of lakhs (Sandesh; Organiser; GSTV, Sept 25–26, 2026). IMD's Ahmedabad centre forecast light-to-moderate rain and thundershowers at isolated places in South Gujarat districts, including Surat, Vadodara, Tapi, Dang and Narmada, for September 27 (IMD Ahmedabad state forecast, issued Sept 26, 2026).
+🌍 Local News & Culture — Rajkot's Pradyuman Park Zoo was closed after a leopard sighting, and a rescue operation was launched (DeshGujarat, Dec 25, 2026). The Directorate of Revenue Intelligence seized 615.43 kg of pseudoephedrine/ephedrine in an operation spanning Gujarat and Maharashtra, including 539.43 kg from a ceramic tile unit in Morbi, and arrested one person (ANI, citing the Ministry of Finance; DeshGujarat, Dec 25, 2026).
 
 **Brief Summary:**
-Gujarat's news cycle this window was shaped by two converging civic events — finalized candidate lists for the Gandhinagar Municipal Corporation polls and a looming three-day bank strike — alongside the closing days of the Ambaji Bhadarvi Poonam Mahamela, which drew lakhs of pilgrims to Banaskantha district. GIFT City also marked World Tourism Day, underscoring Gujarat's push to expand its tourism sector.
+The Gujarat BJP has a new state president, and the government used Good Governance Day to launch a city gas policy and new digital platforms. In business and energy, the Mundra plant's operating directions were extended and Surat is preparing for a rough diamond sale. A cold wave is forecast for parts of Kutch and Saurashtra from December 27.
 
-**Sources consulted:** TV9 Gujarati, TheHawk.in, Indian Masterminds, Gujarat Samachar, Upstox, Zeebiz, Sandesh, Organiser, GSTV, Gujarat First, IMD Ahmedabad (mausam.imd.gov.in)
+**Sources consulted:** DeshGujarat, ANI, Business Standard, BusinessToday

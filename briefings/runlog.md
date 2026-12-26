@@ -7,3 +7,14 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-26
+window: 2026-12-24 → 2026-12-26
+queries: ["Gujarat news December 25 2026", "Gujarat government announcement Bhupendra Patel December 25 2026", "Ahmedabad news December 26 2026", "GIFT City Dholera Ahmedabad metro Surat diamond news December 2026", "DeshGujarat 2026/12/25", "Surat rough diamond sale December 29 Surat Diamond Bourse Special Notified Zone Star Gems", "Ajay Brahmbhatt takes charge Gujarat BJP president Kamalam", "Tata Power Mundra plant Section 11 extension May 31 2027", "Swan Defence Wilson ASA four dry cargo vessels Pipavav order methanol-ready", "Rajkot zoo closed leopard sighting December 2026", "Gujarat City Gas Distribution Policy 2026 ₹6,000 PMUY ₹3,000 PNG Good Governance Day digital portals SPIPA CM Dashboard", "Gujarat unified land law NA clearance TP plots Akhilesh Yadav Gujarat visit Dwarka December 2026", "DeshGujarat December 26 2026 OR December 24 2026 Gujarat", "DRI Operation Narco Glaze 615 kg pseudoephedrine Morbi Mumbai seized", "Gujarat unseasonal rain IMD Ahmedabad forecast 25 December 2026", "Gujarat CM launches digital initiatives Good Governance Day SPIPA website infrastructure monitoring platform portals 25 December 2026", "Gujarat metro highway bullet train airport bridge project news 25 December 2026", "IMD cold wave warning Kutch Saurashtra December 27 to 29 2026", "Vaishnaw 378 km viaduct bullet train 19 of 25 bridges December 2026"]
+items_considered: 20
+items_published: 11
+items_struck: [Swan Defence order value (₹750 crore vs ₹1,500 crore; order itself published without value) | reason: uncorroborated; Naliya minimum 4.5°C | reason: uncorroborated; 1,860 alarm chain pulling incidents in Ahmedabad Division | reason: uncorroborated; Ganpat University Gandhinagar off-campus centre, ~2,000 seats | reason: uncorroborated; Unseasonal rainfall in parts of Gujarat | reason: uncorroborated (headline only, no article text retrieved); Bank of India online transfer suspension | reason: out_of_scope; 3,000 new notaries | reason: out_of_window (2026-12-23); GCC Policy 2.0 and fintech policy | reason: out_of_window (2026-12-18); Ahmedabad–GIFT City Metro Phase-2B gazette notification | reason: no_dateline]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+verification_note: full article pages could not be opened (deshgujarat.com, aninews.in, business-standard.com and cmogujarat.gov.in are not reachable from this environment; Times of India, Indian Express, The Hindu and Ahmedabad Mirror block the search tool). Claims were checked against search-result extracts, and datelines against article URL dates and extracts, not the full pages.
