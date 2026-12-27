@@ -7,3 +7,15 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+
+run: 2026-12-27
+window: 2026-12-25 → 2026-12-27
+queries: ["Gujarat news 2026-12-27", "Gujarat government announcement Bhupendra Patel December 26 2026", "Ahmedabad news December 26 2026", "GIFT City Dholera Surat diamond news December 25 2026", "Surat Vadodara Rajkot news December 26 2026", "Amit Shah Ahmedabad Gandhinagar visit inaugurates December 27 2026", "Girnar ropeway closed Vadodara IndiGo bird hit Morbi gas price cut December 2026", "Amit Shah Gandhinagar 100 per cent PNG connectivity villages", "Gujarat City Gas Distribution Policy 2026", "Morbi ceramic Gujarat Gas price cut (2 queries)", "deshgujarat 2026/12/26", "Amit Shah reviews Commonwealth Games 2030 Olympics preparations", "Ambaji ropeway close January 1 2027", "Kankaria Carnival 2026", "Bhupendra Patel Banaskantha December 27 2026", "Gujarat College foundation stone", "Vallabhipur Jain acharya convoy robbery", "Jamnagar G.G. Hospital newborn", "deshgujarat 2026/12/27 Ahmedabad metro bullet train highway", "Rajkot Pradyuman Park Zoo leopard"]
+items_considered: 19
+items_published: 11
+items_struck: [Girnar ropeway suspended by 40 kmph winds | reason: no_dateline; Ambaji Gabbar ropeway closure from January 1 | reason: out_of_window (decision reported late November/early December); Gujarat ration dealers' indefinite strike from January 1 | reason: uncorroborated (headline only retrieved); CM visit to Banaskantha on December 27 | reason: uncorroborated; 91 per cent citizen satisfaction figure | reason: uncorroborated; Morbi 124 wall tile units' one-month shutdown | reason: uncorroborated (single outlet); Ahmedabad Metro record 2.76 lakh ridership | reason: out_of_window (2026-12-20); Vadodara suspected JeM operative arrest | reason: out_of_window (2026-11-27)]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+verification_note: All direct page fetches failed (hosts not reachable under this environment's network policy). Articles were read only as search-result extracts; datelines come from publisher date stamps in article URLs or dates given in those extracts, not from opening the pages. Self-audit item 2 (dateline verified from the article itself) was therefore not fully met.
