@@ -7,3 +7,16 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-29 (manual evening re-run; the scheduled morning edition is commit ac5fccf on branch claude/funny-ramanujan-awokb2)
+window: 2026-12-27 → 2026-12-29
+queries: ["Gujarat news 2026-12-29", "Gujarat government announcement December 29 2026", "GIFT City news December 28 2026", "Gujarat cold wave IMD Ahmedabad weather December 28 2026", "Ahmedabad metro OR Dholera OR bullet train December 2026 news", "deshgujarat.com 2026/12/27, 2026/12/28 and 2026/12/29 (site-restricted)", "Ahmedabad / Surat / Vadodara Rajkot / Gandhinagar news December 28 2026", plus one or more corroboration searches each for: Deepak Nitrite lift, NDPS courts, NIA chargesheet, tourism policy, greenfield ports, shipbuilding cluster, Modhera, AMC flyovers, mayors' visit, Dholera, cold wave, ITIs, bullet train, Sarkhej-Dholera rail, Banaskantha works, ration strike, Ahwa temple, Dwarka boats, Derol bridge]
+deshgujarat_fetched: no (homepage fetch failed: host not reachable under the session network policy; category page on the same host not tried; site-restricted search used instead)
+items_considered: 27
+items_published: 15
+items_struck: [Ration dealers' indefinite strike from January 1 | reason: no_dateline (Gujarat Samachar only); Rs 3,000 crore ITI upgrade | reason: uncorroborated (other reports give about Rs 2,800 crore); 300 crore tonne port target and six greenfield ports | reason: uncorroborated figures, ports proposal first reported 2026-08-07; Number of mayors in Delhi | reason: uncorroborated (13 vs 15; item kept, number dropped); Derol bridge injured count and project cost | reason: uncorroborated (3 vs 4 injured, Rs 155 crore vs Rs 220 crore; item kept, numbers dropped); AMC flyover count and Rs 24 crore cost | reason: uncorroborated (item kept, numbers dropped); Ahmedabad minimum on December 28 | reason: uncorroborated (9.8°C vs 9.6°C); Sarkhej-Dholera rail tender extension | reason: out_of_window (2026-12-19); City Gas Distribution Policy | reason: out_of_window (2026-12-25); SMC National Water Award | reason: out_of_scope (event held in New Delhi, single source); Valsad wild boar attack, Bardoli jewellery theft arrests, Surat doctors' suspension, Ghatlodia theft | reason: uncorroborated (single source, not followed up); Anti-Doping Bill | reason: out_of_scope (national)]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+email_label: applied
+notes: No article page could be opened; deshgujarat.com and english.gujaratsamachar.com were unreachable and no other site was tried. Claims were checked against search-result summaries, and datelines against dates in article URLs, so the "verified from the article itself" check was NOT met in full. Outlets cited with "also", and the follow-up reports on the Derol bridge, had no dateline confirmed.
