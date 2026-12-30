@@ -7,3 +7,16 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-30
+window: 2026-12-28 → 2026-12-30
+queries: ["Gujarat news 2026-12-30", "Gujarat government announcement December 29 2026", "GIFT City news December 29 2026", "Ahmedabad news December 29 2026", "Gujarat weather IMD cold wave Naliya December 29 2026", "Surat diamond industry news December 2026", "DeshGujarat December 29 2026", "Gujarat December 28 2026 Chief Minister Bhupendra Patel", "Surat Diamond Bourse first rough diamond sale Star Gems December 29 2026 Special Notified Zone", "Gujarat cold wave Kutch Saurashtra rain forecast December 28 29 30 2026", "Ahmedabad Surat Vadodara Rajkot Gandhinagar news 29 December 2026", "Vibrant Gujarat 2027 summit December 29 2026", "NIA chargesheet 13 accused Jaish-e-Mohammad Sidhpur module Gujarat", "Gujarat Tourism Policy 2026-2030 launched Bhupendra Patel incentives capital subsidy", "Luxembourg Grand Duke Guillaume state visit India January 2027 Vibrant Gujarat", "ED attaches Shootspace Digital GIFT City properties Ponzi 8.39 crore", "Hiraba Bhavan Ahmedabad Civil Hospital inauguration December 30 Hiraba Ni Rasoi", "Gujarat infrastructure metro bullet train corridor highway bridge December 28 December 29 2026", "Gujarat December 30 2026 (failed: domains blocked to search tool)", "Dang Ahwa Hanuman temple vandalised Shivling Jalaram Bapa idol police", "26 fishing boats seized Dwarka LED light fishing police"]
+deshgujarat_fetched: no (deshgujarat.com and english.gujaratsamachar.com do not resolve from this environment; likely outside its allowed network domains. DeshGujarat was covered through search results only)
+dateline_verification: PARTIAL - no article page could be opened. Dates come from article permalinks and search-result content, not from the page datelines the instructions require. Sources cited without a date (Gujarat Samachar, Sandesh, ThePrint) had no date visible.
+items_considered: 16
+items_published: 8
+items_struck: [Ahwa (Dang) temple vandalism | reason: uncorroborated (outlets conflict on whether the accused is arrested); Gujarat High Court pendency and judge vacancies | reason: uncorroborated (single source, item is all figures); Ahmedabad-Kota Vande Bharat sleeper | reason: uncorroborated (not confirmed by Railways); GI/Trademark/Design Bills in Rajya Sabha | reason: out_of_scope; Longevity and wellness track at Vibrant Gujarat 2027 | reason: uncorroborated (figures); Surat arrest over banned Chinese manja | reason: no_dateline (headline only); CM's Banaskantha development works | reason: out_of_window (2026-12-27); Surat-Vapi bullet train progress | reason: out_of_window (2026-12-24)]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+email_label: applied
