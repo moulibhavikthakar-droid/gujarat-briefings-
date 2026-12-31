@@ -7,3 +7,17 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2026-12-31
+window: 2026-12-29 → 2026-12-31
+queries: ["Gujarat news 2026-12-31", "Gujarat government announcement December 30 2026", "Ahmedabad news December 30 2026", "Surat Vadodara Rajkot news December 30 2026", "GIFT City Dholera SIR December 2026 news", "Gujarat weather IMD cold wave forecast December 30 2026", "DeshGujarat 2026/12/30 Gujarat (deshgujarat.com only)", "DeshGujarat December 29 2026 Gujarat news (deshgujarat.com only)", "Gujarat December 30 2026 Bhupendra Patel cabinet Vibrant Gujarat 2027", "Ahmedabad news December 30 2026 New Year police AMC", "Surat news December 30 2026", "Vadodara news December 30 2026", "Rajkot news December 30 2026", "Gandhinagar GIFT City news December 29 2026", "Gujarat December 31 2026", plus 10 corroboration searches: 53 MoUs, CBG policy, NDPS courts, Kwant CNG explosion, NIA Sidhpur chargesheet, cold wave temperatures, ED Shootspace, mayors in Delhi, BHAVYA Jambusar, Ahmedabad NYE traffic]
+deshgujarat_fetched: no (deshgujarat.com is not in this environment's allowed network domains; english.gujaratsamachar.com failed the same way. The category page is on the same blocked host, and sandesh.com was not tried.)
+dateline_note: no article page could be opened. Content came from search results; dates came from date-stamped article URLs or dates given in search results, not from datelines read on the pages. Step 3's dateline check was therefore not fully met.
+items_considered: 24
+items_published: 10
+items_struck: [Gujarat mayors meet PM Modi and Amit Shah in New Delhi | reason: out_of_scope; Delhi fog flight and train delays | reason: out_of_scope; Ahmedabad New Year's Eve security and road closures | reason: no_dateline (some results were for the previous year); Vadodara, Surat and Rajkot aggregator items | reason: no_dateline; University of Surrey GIFT City campus | reason: no_dateline; Naliya, Rajkot and Deesa temperature figures | reason: uncorroborated (event kept, numbers dropped); Gujarat High Court pendency, secondary dropout rate, 26 fishing boats seized, eight PMJAY hospitals | reason: uncorroborated (single-outlet numbers)]
+items_not_selected: [ACB disproportionate assets cases; PDEU expulsions; Dholera food court; Ahmedabad-Kota Vande Bharat sleeper (unconfirmed proposal); trains affected by Rajasthan block]
+sections_empty: []
+corpus_staleness_warning: true (generic and city searches returned mostly old pages; TODAY unchanged)
+email_delivery: sent
+email_label: applied

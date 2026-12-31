@@ -1,21 +1,22 @@
-🗓️ Gujarat Daily Briefing | 2026-09-27
+🗓️ Gujarat Daily Briefing | 2026-12-31
 
 **Top Headlines:**
-• Congress and BJP finalized candidate lists for the Gandhinagar Municipal Corporation civic polls as nominations closed; Congress's second list added 16 candidates, taking its total to 35 (Gandhinagar) (TV9 Gujarati / TheHawk.in, Sept 26, 2026)
-• A three-day nationwide bank strike (Sept 28–30) called by the United Forum of Bank Unions will hit Gujarat hard: over 1 lakh employees across 16 banks and roughly 5,400 branches statewide, with about 30,000 employees in Ahmedabad alone (Ahmedabad and statewide) (Indian Masterminds / Gujarat Samachar, Sept 25–27, 2026)
-• The Ambaji Bhadarvi Poonam Mahamela drew record crowds as it entered its final days, with 3.72 lakh devotees recorded on Day 6 alone (Ambaji, Banaskantha district) (Sandesh, Sept 25–26, 2026)
-• GIFT City marked World Tourism Day with Deputy CM Harsh Sanghavi discussing plans to grow Gujarat's tourism sector (Gandhinagar) (Gujarat First, Sept 27, 2026)
+• Gujarat signed 53 more MoUs, with projected employment of about 1.26 lakh jobs, in its fifth signing round ahead of the Vibrant Gujarat Global Summit on January 10–12, 2027 (Gandhinagar) (DeshGujarat; IANS via Social News XYZ, Dec 30, 2026)
+• The state launched its Compressed Bio-Gas Policy-2026, offering capital assistance of up to ₹15 crore per project along with interest subsidies (Gandhinagar) (DeshGujarat; IANS via Social News XYZ, Dec 30, 2026)
+• Two men were killed when a vehicle's CNG tank exploded during refilling at a fuel station in Kwant; the cause is not yet known (Chhota Udepur district) (DeshGujarat; IANS via Social News XYZ, Dec 30, 2026)
+• Gujarat will start 59 exclusive NDPS courts on January 1 to speed up drug trials, Deputy CM Harsh Sanghavi announced (Statewide) (ANI; IANS; DeshGujarat, Dec 29, 2026)
+• The NIA filed its first chargesheet against 13 arrested accused in the alleged Jaish-e-Mohammad Sidhpur module case before a special court (Ahmedabad) (ANI; DeshGujarat, Dec 29, 2026)
 
 **Key Sections:**
-🏛️ Politics & Governance — Nomination filing for the 44-seat, 11-ward Gandhinagar Municipal Corporation closed on September 26; BJP and Congress completed their candidate slates, with Congress's second list of 16 names bringing its total to 35 (TV9 Gujarati; TheHawk.in, Sept 26, 2026).
+🏛️ Politics & Governance — The 59 NDPS courts come amid a backlog of 5,149 cases pending before the state's special NDPS courts as of August 15, 2026 (DeshGujarat, Dec 29, 2026; Indian Masterminds). In the Sidhpur module case, the NIA alleges the accused pledged allegiance to JeM and that two of them were planning a terror training camp in Gujarat; it says its investigation is continuing (ANI, Dec 29, 2026).
 
-💼 Business & Economy — The United Forum of Bank Unions' three-day strike (Sept 28–30) over a five-day banking week demand is expected to shut roughly 5,400 branches and affect over 1 lakh public-sector bank employees across 16 banks in Gujarat, with about 30,000 in Ahmedabad; private lenders (ICICI, HDFC, Axis) and cooperative banks will operate normally, and SLBC-Gujarat has urged customers to complete transactions in advance (Indian Masterminds; Gujarat Samachar; Upstox, Sept 25–27, 2026). Separately, GIFT City hosted a World Tourism Day event on September 27 with Deputy CM Harsh Sanghavi (Gujarat First, Sept 27, 2026).
+💼 Business & Economy — The bio-gas policy covers projects using agricultural residue, cattle dung and organic waste (DeshGujarat, Dec 30, 2026). GIFT City will host seminars on global finance and NRI investment during the Vibrant Gujarat summit (IANS via Social News XYZ, Dec 30, 2026). Separately, the Enforcement Directorate provisionally attached eight properties worth about ₹8.39 crore, including commercial premises in GIFT City, in the Shootspace Digital investment fraud case (Enforcement Directorate; DeshGujarat, Dec 29, 2026).
 
-🏗️ Infrastructure & Development — No verified updates in the last 48 hours.
+🏗️ Infrastructure & Development — Gujarat is one of five states competing for a chemical park under the Centre's BHAVYA Rasayan scheme, which will select three; the state has proposed a site at Jambusar in Bharuch district (DeshGujarat, Dec 30, 2026; Daily Excelsior).
 
-🌍 Local News & Culture — The Ambaji Bhadarvi Poonam Mahamela in Banaskantha district drew 3.72 lakh devotees on its sixth day (Sept 25) as the seven-day fair entered its final stretch, with cumulative attendance running into the tens of lakhs (Sandesh; Organiser; GSTV, Sept 25–26, 2026). IMD's Ahmedabad centre forecast light-to-moderate rain and thundershowers at isolated places in South Gujarat districts, including Surat, Vadodara, Tapi, Dang and Narmada, for September 27 (IMD Ahmedabad state forecast, issued Sept 26, 2026).
+🌍 Local News & Culture — The cold eased, with minimum temperatures rising across several cities (DeshGujarat, Dec 30, 2026). In Ahwa, Dang district, a Hanuman temple was allegedly vandalised; the motive and those responsible are unknown (DeshGujarat, Dec 29, 2026).
 
 **Brief Summary:**
-Gujarat's news cycle this window was shaped by two converging civic events — finalized candidate lists for the Gandhinagar Municipal Corporation polls and a looming three-day bank strike — alongside the closing days of the Ambaji Bhadarvi Poonam Mahamela, which drew lakhs of pilgrims to Banaskantha district. GIFT City also marked World Tourism Day, underscoring Gujarat's push to expand its tourism sector.
+Gujarat's run-up to the Vibrant Gujarat summit dominated the window, with a new round of MoUs and a bio-gas policy. Law enforcement was the other main thread, through the new NDPS courts, the NIA chargesheet and the ED attachment, while Chhota Udepur saw a fatal CNG explosion.
 
-**Sources consulted:** TV9 Gujarati, TheHawk.in, Indian Masterminds, Gujarat Samachar, Upstox, Zeebiz, Sandesh, Organiser, GSTV, Gujarat First, IMD Ahmedabad (mausam.imd.gov.in)
+**Sources consulted:** DeshGujarat, ANI, IANS (via Social News XYZ and IANS Live), Enforcement Directorate, Indian Masterminds, Daily Excelsior
