@@ -7,3 +7,16 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+run: 2027-01-01
+window: 2026-12-30 → 2027-01-01
+queries: ["Gujarat news 2027-01-01", "Gujarat government announcement 31 December 2026", "Ahmedabad news December 31 2026", "GIFT City Dholera Ahmedabad metro news December 30 2026", "Gujarat weather cold wave IMD Ahmedabad January 1 2027", "Gujarat December 31 2026 (deshgujarat.com only)", "Gujarat December 30 2026 (deshgujarat.com only)", "Gujarat January 1 2027", "Surat news 2026-12-31", "Vadodara news 2026-12-31", "Rajkot news 2026-12-31", "Gandhinagar Chief Minister Bhupendra Patel 2026-12-31", "Ahmedabad news 2026-12-31 New Year police", plus 9 corroboration searches (Chief Secretary, MoUs, CBG policy, Package-26, Kapodra fire, construction deadlines, NTPC Vanki, temperatures, Kankaria/Law Garden)]
+deshgujarat_fetched: no (host blocked by session network policy; english.gujaratsamachar.com also blocked; category page and sandesh.com not tried)
+dateline_verification: article pages could not be opened. Dates rest on date-stamped article URLs and article text returned by search, NOT on article-page fetches as Step 2b/3 requires. Gujarat CMO, ETV Bharat and Gujarat Samachar were used as corroboration only.
+items_considered: 21
+items_published: 11
+items_struck: [Gujarat Tourism Policy 2026-2030 launch | reason: out_of_window (Dec 28); Nal Se Jal / Jal Jeevan review | reason: out_of_window (Dec 29); Hiraba Bhavan, Ahmedabad Civil Hospital | reason: out_of_window (article Dec 29, inauguration not confirmed); New Year train waiting lists | reason: out_of_window (Dec 29); New Year's Eve police deployment, Ahmedabad and statewide | reason: no_dateline; Rajkot police checking and 10.6°C reading | reason: no_dateline; Kankaria Carnival closing | reason: out_of_window (previews only); Trains hit by Rajasthan block | reason: uncorroborated (dates single-source); Package-26 length, opening date and trial duration | reason: uncorroborated (numbers dropped, item kept); Kapodra fire injury count | reason: uncorroborated (reports say 3 or 4; number dropped, item kept); Minor's passport, Gujarat HC | not selected]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+email_label: applied

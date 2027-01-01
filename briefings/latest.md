@@ -1,21 +1,23 @@
-🗓️ Gujarat Daily Briefing | 2026-09-27
+🗓️ Gujarat Daily Briefing | 2027-01-01
 
-**Top Headlines:**
-• Congress and BJP finalized candidate lists for the Gandhinagar Municipal Corporation civic polls as nominations closed; Congress's second list added 16 candidates, taking its total to 35 (Gandhinagar) (TV9 Gujarati / TheHawk.in, Sept 26, 2026)
-• A three-day nationwide bank strike (Sept 28–30) called by the United Forum of Bank Unions will hit Gujarat hard: over 1 lakh employees across 16 banks and roughly 5,400 branches statewide, with about 30,000 employees in Ahmedabad alone (Ahmedabad and statewide) (Indian Masterminds / Gujarat Samachar, Sept 25–27, 2026)
-• The Ambaji Bhadarvi Poonam Mahamela drew record crowds as it entered its final days, with 3.72 lakh devotees recorded on Day 6 alone (Ambaji, Banaskantha district) (Sandesh, Sept 25–26, 2026)
-• GIFT City marked World Tourism Day with Deputy CM Harsh Sanghavi discussing plans to grow Gujarat's tourism sector (Gandhinagar) (Gujarat First, Sept 27, 2026)
+Top Headlines:
 
-**Key Sections:**
-🏛️ Politics & Governance — Nomination filing for the 44-seat, 11-ward Gandhinagar Municipal Corporation closed on September 26; BJP and Congress completed their candidate slates, with Congress's second list of 16 names bringing its total to 35 (TV9 Gujarati; TheHawk.in, Sept 26, 2026).
+• The Gujarat government extended Chief Secretary Manoj Kumar Das's service by one year, keeping him in office until December 31, 2027 (Gandhinagar) (DeshGujarat; ETV Bharat, Dec 30, 2026)
+• Gujarat signed 53 more MoUs ahead of the Vibrant Gujarat Global Summit 2027, with a projected potential of 1,25,999 jobs (Gandhinagar) (DeshGujarat, Dec 30, 2026; Gujarat CMO)
+• The state launched its Compressed Bio-Gas Policy 2026, offering capital assistance of up to ₹15 crore per project (Gandhinagar) (DeshGujarat; IANS, Dec 30, 2026; ANI, Dec 31, 2026)
+• The government fixed category-wise completion deadlines for public buildings, roads and bridges, and made them mandatory in future tenders (Statewide) (ANI; DeshGujarat, Dec 31, 2026)
+• A fire that began in parked two-wheelers in Kapodra spread to adjoining buildings; people were injured and trapped residents were rescued (Surat) (DeshGujarat; Social News XYZ, Dec 31, 2026)
 
-💼 Business & Economy — The United Forum of Bank Unions' three-day strike (Sept 28–30) over a five-day banking week demand is expected to shut roughly 5,400 branches and affect over 1 lakh public-sector bank employees across 16 banks in Gujarat, with about 30,000 in Ahmedabad; private lenders (ICICI, HDFC, Axis) and cooperative banks will operate normally, and SLBC-Gujarat has urged customers to complete transactions in advance (Indian Masterminds; Gujarat Samachar; Upstox, Sept 25–27, 2026). Separately, GIFT City hosted a World Tourism Day event on September 27 with Deputy CM Harsh Sanghavi (Gujarat First, Sept 27, 2026).
+Key Sections:
 
-🏗️ Infrastructure & Development — No verified updates in the last 48 hours.
+🏛️ Politics & Governance — The General Administration Department notified the Chief Secretary's extension on December 30 (DeshGujarat, Dec 30, 2026). Separately, the Centre told the Lok Sabha that Gujarat is the only drought-hit state not to have sought NDRF aid (DeshGujarat, Dec 30, 2026).
 
-🌍 Local News & Culture — The Ambaji Bhadarvi Poonam Mahamela in Banaskantha district drew 3.72 lakh devotees on its sixth day (Sept 25) as the seven-day fair entered its final stretch, with cumulative attendance running into the tens of lakhs (Sandesh; Organiser; GSTV, Sept 25–26, 2026). IMD's Ahmedabad centre forecast light-to-moderate rain and thundershowers at isolated places in South Gujarat districts, including Surat, Vadodara, Tapi, Dang and Narmada, for September 27 (IMD Ahmedabad state forecast, issued Sept 26, 2026).
+💼 Business & Economy — Energy projects accounted for the most MoUs in the latest Vibrant Gujarat round, which Chief Minister Bhupendra Patel and Deputy CM Harsh Sanghavi attended (Gujarat CMO; DeshGujarat, Dec 30, 2026). NTPC Green Energy declared 15.75 MW of its Vanki wind project in Kutch in commercial operation from December 31, according to its stock exchange filing (News Today World, Dec 31, 2026).
 
-**Brief Summary:**
-Gujarat's news cycle this window was shaped by two converging civic events — finalized candidate lists for the Gandhinagar Municipal Corporation polls and a looming three-day bank strike — alongside the closing days of the Ambaji Bhadarvi Poonam Mahamela, which drew lakhs of pilgrims to Banaskantha district. GIFT City also marked World Tourism Day, underscoring Gujarat's push to expand its tourism sector.
+🏗️ Infrastructure & Development — The new public works deadlines allow 9 to 24 months for buildings, 3 to 24 months for roads and 6 to 24 months for bridges and flyovers (IANS via Social News XYZ; ANI, Dec 31, 2026). NHAI is opening the Package-26 stretch of the Delhi–Vadodara Expressway in Dahod district on a toll-free trial basis; it calls this an interim arrangement, with hill cutting and slope stabilisation still pending (DeshGujarat, Dec 31, 2026).
 
-**Sources consulted:** TV9 Gujarati, TheHawk.in, Indian Masterminds, Gujarat Samachar, Upstox, Zeebiz, Sandesh, Organiser, GSTV, Gujarat First, IMD Ahmedabad (mausam.imd.gov.in)
+🌍 Local News & Culture — The cold eased across several cities, with Deesa the coldest at 8.3°C and Ahmedabad's minimum rising to 13.9°C, as reported on December 30 (DeshGujarat, Dec 30, 2026; Gujarat Samachar). The Ahmedabad Municipal Corporation will extend English-medium teaching up to Class 12 at a school in Thaltej, and plans a rent policy for chaniya-choli traders at Law Garden (DeshGujarat, Dec 31, 2026). Police are investigating the cause of the Kapodra fire in Surat (DeshGujarat, Dec 31, 2026).
+
+Brief Summary: The state government closed the year with administrative continuity at the top, a new bio-gas policy, another round of investment MoUs and binding deadlines for public works. In Surat, a fire in Kapodra spread from parked vehicles to buildings, while the cold eased across several cities.
+
+Sources consulted: DeshGujarat, ANI, IANS, Gujarat CMO, ETV Bharat, Gujarat Samachar, Social News XYZ, News Today World
