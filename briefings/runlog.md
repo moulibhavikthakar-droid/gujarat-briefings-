@@ -7,3 +7,17 @@ items_struck: [Woman steals wallet at Navrangpura/Law Garden Starbucks, ₹27,00
 sections_empty: [Infrastructure & Development]
 corpus_staleness_warning: false
 email_delivery: sent
+
+
+run: 2027-01-02
+window: 2026-12-31 → 2027-01-02
+queries: ["Gujarat news 2027-01-02", "Gujarat government announcement January 1 2027", "Ahmedabad news January 1 2027", "Surat diamond industry GIFT City news January 2027", "Gujarat IMD weather cold wave Naliya January 1 2027", "DeshGujarat January 1 2027 (deshgujarat.com only)", "Gujarat December 31 2026 news in brief (deshgujarat.com only)", "Gujarat January 2 2027 news Ahmedabad Surat Vadodara Rajkot Gandhinagar", "Vibrant Gujarat Global Summit 2027 preparations", "Gujarat cold wave minimum temperature December 31 2026", plus per-item corroboration searches (ration strike, expressway, Dholera airport, GST, Surat fire, Dwarka museum, HC Chief Justice, Rajesh Power MoU, Kandla port, Surat arson arrests, Gandhinagar no-parking, Rajkot/Vadodara, flower show)]
+deshgujarat_fetched: no (direct fetch blocked: deshgujarat.com and english.gujaratsamachar.com are not reachable under this environment's network settings)
+dateline_method: article pages could not be opened; datelines taken from the date in each DeshGujarat article's own permalink (/YYYY/MM/DD/) and content from search-tool extracts. Weaker than the Step 2b/3 check. Corroborating outlets' article dates were not individually verified.
+items_considered: 24
+items_published: 13
+items_struck: [Arrests over the Surat Kapodra fire | reason: no_dateline; Surat fire injury count (3 vs 4) | reason: uncorroborated, number dropped; Rajkot conductor count (80) | reason: uncorroborated, number dropped; Ahmedabad minimum 15.1°C and warmer January forecast | reason: no_dateline; Cold wave readings Dec 27-30 | reason: out_of_window; Flower Show Guinness records, VIP slot cancellation, budget allegation | reason: no_dateline; Strategic gas reserves session | reason: uncorroborated; Ahmedabad Crime Branch Rs 1.5 crore vehicle | reason: uncorroborated; Indonesian President's possible Jamnagar visit | reason: uncorroborated (no official announcement); Paldi balloon car fire and Dhoraji bull attack | reason: uncorroborated; 197 Indian fishermen in Pakistani jails | reason: out_of_scope; Flight ticket cancellation-charge rule | reason: out_of_scope]
+sections_empty: []
+corpus_staleness_warning: false
+email_delivery: sent
+email_label: applied
